@@ -1,0 +1,2911 @@
+[
+  {
+      "question": "En quelle année a eu lieu la Révolution française ?", 
+      "options": ["1789", "1792", "1799", "1804"], 
+      "correct": 0, 
+      "theme": "histoire",
+      "difficulte": "facile",
+      "temps_de_réponse": 20
+  },
+  {
+      "question": "Qui a été le premier président des États-Unis ?", 
+      "options": ["Thomas Jefferson", "George Washington", "Abraham Lincoln", "John Adams"], 
+      "correct": 1, 
+      "theme": "histoire",
+      "difficulte": "facile",
+      "temps_de_réponse": 20
+  },
+  {
+      "question": "En quelle année la Première Guerre mondiale a-t-elle commencé ?", 
+      "options": ["1914", "1916", "1918", "1920"], 
+      "correct": 0, 
+      "theme": "histoire",
+      "difficulte": "facile",
+      "temps_de_réponse": 20
+  },
+  {
+      "question": "Quel pharaon est connu pour sa tombe découverte intacte en 1922 ?", 
+      "options": ["Ramsès II", "Toutânkhamon", "Cléopâtre", "Akhenaton"], 
+      "correct": 1, 
+      "theme": "histoire",
+      "difficulte": "facile",
+      "temps_de_réponse": 20
+  },
+  {
+      "question": "Quelle civilisation a construit les pyramides de Gizeh ?", 
+      "options": ["Les Romains", "Les Grecs", "Les Égyptiens", "Les Mayas"], 
+      "correct": 2, 
+      "theme": "histoire",
+      "difficulte": "facile",
+      "temps_de_réponse": 20
+  },
+  {
+      "question": "Qui était Jeanne d'Arc ?", 
+      "options": ["Une reine française", "Une héroïne de guerre française", "Une écrivaine célèbre", "Une exploratrice"], 
+      "correct": 1, 
+      "theme": "histoire",
+      "difficulte": "facile",
+      "temps_de_réponse": 20
+  },
+  {
+      "question": "En quelle année Christophe Colomb a-t-il découvert l'Amérique ?", 
+      "options": ["1492", "1498", "1500", "1510"], 
+      "correct": 0, 
+      "theme": "histoire",
+      "difficulte": "facile",
+      "temps_de_réponse": 20
+  },
+  {
+      "question": "Quel roi de France était surnommé 'Le Roi Soleil' ?", 
+      "options": ["Louis XIV", "Louis XV", "Louis XVI", "Henri IV"], 
+      "correct": 0, 
+      "theme": "histoire",
+      "difficulte": "facile",
+      "temps_de_réponse": 20
+  },
+  {
+      "question": "Quelle bataille a marqué la défaite définitive de Napoléon Bonaparte ?", 
+      "options": ["Austerlitz", "Waterloo", "Trafalgar", "Wagram"], 
+      "correct": 1, 
+      "theme": "histoire",
+      "difficulte": "facile",
+      "temps_de_réponse": 20
+  },
+  {
+      "question": "Quand la Seconde Guerre mondiale s'est-elle terminée en Europe ?", 
+      "options": ["Mai 1945", "Août 1945", "Décembre 1944", "Janvier 1946"], 
+      "correct": 0, 
+      "theme": "histoire",
+      "difficulte": "facile",
+      "temps_de_réponse": 20
+  },
+  {
+      "question": "Qui a peint La Joconde ?", 
+      "options": ["Michel-Ange", "Léonard de Vinci", "Raphaël", "Botticelli"], 
+      "correct": 1, 
+      "theme": "histoire",
+      "difficulte": "facile",
+      "temps_de_réponse": 20
+  },
+  {
+      "question": "En quelle année le mur de Berlin est-il tombé ?", 
+      "options": ["1985", "1987", "1989", "1991"], 
+      "correct": 2, 
+      "theme": "histoire",
+      "difficulte": "facile",
+      "temps_de_réponse": 20
+  },
+  {
+      "question": "Quel célèbre navire a coulé lors de son voyage inaugural en 1912 ?", 
+      "options": ["Le Queen Mary", "Le Titanic", "Le Lusitania", "Le Britannic"], 
+      "correct": 1, 
+      "theme": "histoire",
+      "difficulte": "facile",
+      "temps_de_réponse": 20
+  },
+  {
+      "question": "Qui a été le premier homme à marcher sur la Lune ?", 
+      "options": ["Buzz Aldrin", "Youri Gagarine", "Neil Armstrong", "John Glenn"], 
+      "correct": 2, 
+      "theme": "histoire",
+      "difficulte": "facile",
+      "temps_de_réponse": 20
+  },
+  {
+      "question": "Quelle était la capitale de l'Empire romain ?", 
+      "options": ["Rome", "Constantinople", "Alexandrie", "Athènes"], 
+      "correct": 0, 
+      "theme": "histoire",
+      "difficulte": "facile",
+      "temps_de_réponse": 20
+  },
+  {
+      "question": "Quel pays a été dirigé par Fidel Castro pendant plusieurs décennies ?", 
+      "options": ["Venezuela", "Mexique", "Cuba", "Nicaragua"], 
+      "correct": 2, 
+      "theme": "histoire",
+      "difficulte": "facile",
+      "temps_de_réponse": 20
+  },
+  {
+      "question": "Quel événement a déclenché la Première Guerre mondiale ?", 
+      "options": ["L'assassinat de l'archiduc François-Ferdinand", "L'invasion de la Pologne", "Le naufrage du Lusitania", "La révolution russe"], 
+      "correct": 0, 
+      "theme": "histoire",
+      "difficulte": "facile",
+      "temps_de_réponse": 20
+  },
+  {
+      "question": "En quelle année la Déclaration des droits de l'homme et du citoyen a-t-elle été adoptée ?", 
+      "options": ["1776", "1789", "1792", "1804"], 
+      "correct": 1, 
+      "theme": "histoire",
+      "difficulte": "facile",
+      "temps_de_réponse": 20
+  },
+  {
+      "question": "Qui était le dieu grec de la guerre ?", 
+      "options": ["Zeus", "Apollon", "Arès", "Hermès"], 
+      "correct": 2, 
+      "theme": "histoire",
+      "difficulte": "facile",
+      "temps_de_réponse": 20
+  },
+  {
+      "question": "Quelle reine d'Égypte s'est suicidée avec un serpent ?", 
+      "options": ["Néfertiti", "Hatchepsout", "Cléopâtre", "Tiyi"], 
+      "correct": 2, 
+      "theme": "histoire",
+      "difficulte": "facile",
+      "temps_de_réponse": 20
+  },
+  {
+      "question": "Qui a inventé l'imprimerie moderne en Europe ?", 
+      "options": ["Léonard de Vinci", "Johannes Gutenberg", "Galilée", "Copernic"], 
+      "correct": 1, 
+      "theme": "histoire",
+      "difficulte": "facile",
+      "temps_de_réponse": 20
+  },
+  {
+      "question": "Qui était le roi de France lors de la Révolution française ?", 
+      "options": ["Louis XIV", "Louis XV", "Louis XVI", "Charles X"], 
+      "correct": 2, 
+      "theme": "histoire",
+      "difficulte": "facile",
+      "temps_de_réponse": 20
+  },
+  {
+      "question": "Quelle ville japonaise a été la première à subir une attaque atomique ?", 
+      "options": ["Tokyo", "Nagasaki", "Hiroshima", "Kyoto"], 
+      "correct": 2, 
+      "theme": "histoire",
+      "difficulte": "facile",
+      "temps_de_réponse": 20
+  },
+  {
+      "question": "Qui était le premier empereur de Rome ?", 
+      "options": ["Jules César", "Auguste", "Néron", "Marc-Aurèle"], 
+      "correct": 1, 
+      "theme": "histoire",
+      "difficulte": "facile",
+      "temps_de_réponse": 20
+  },
+  {
+      "question": "En quelle année Charlemagne a-t-il été couronné empereur ?", 
+      "options": ["768", "800", "814", "843"], 
+      "correct": 1, 
+      "theme": "histoire",
+      "difficulte": "facile",
+      "temps_de_réponse": 20
+  },
+  {
+      "question": "Quel navigateur portugais a été le premier à atteindre l'Inde par voie maritime ?", 
+      "options": ["Christophe Colomb", "Ferdinand Magellan", "Vasco de Gama", "Amerigo Vespucci"], 
+      "correct": 2, 
+      "theme": "histoire",
+      "difficulte": "facile",
+      "temps_de_réponse": 20
+  },
+  {
+      "question": "Qui a dirigé l'URSS pendant la majeure partie de la Seconde Guerre mondiale ?", 
+      "options": ["Lénine", "Staline", "Trotski", "Khrouchtchev"], 
+      "correct": 1, 
+      "theme": "histoire",
+      "difficulte": "facile",
+      "temps_de_réponse": 20
+  },
+  {
+      "question": "Qui a découvert la pénicilline ?", 
+      "options": ["Louis Pasteur", "Marie Curie", "Alexander Fleming", "Robert Koch"], 
+      "correct": 2, 
+      "theme": "histoire",
+      "difficulte": "facile",
+      "temps_de_réponse": 20
+  },
+  {
+      "question": "Quel traité a mis fin à la Première Guerre mondiale ?", 
+      "options": ["Traité de Paris", "Traité de Versailles", "Traité de Tordesillas", "Traité de Westphalie"], 
+      "correct": 1, 
+      "theme": "histoire",
+      "difficulte": "facile",
+      "temps_de_réponse": 20
+  },
+  {
+      "question": "En quelle année l'Union soviétique a-t-elle été dissoute ?", 
+      "options": ["1989", "1990", "1991", "1993"], 
+      "correct": 2, 
+      "theme": "histoire",
+      "difficulte": "facile",
+      "temps_de_réponse": 20
+  },
+  {
+      "question": "Qui était le président américain pendant la guerre de Sécession ?", 
+      "options": ["Thomas Jefferson", "Andrew Jackson", "Abraham Lincoln", "Ulysses S. Grant"], 
+      "correct": 2, 
+      "theme": "histoire",
+      "difficulte": "facile",
+      "temps_de_réponse": 20
+  },
+  {
+      "question": "Quel événement marque traditionnellement la fin du Moyen Âge ?", 
+      "options": ["La chute de Constantinople", "La découverte de l'Amérique", "L'invention de l'imprimerie", "La Renaissance"], 
+      "correct": 0, 
+      "theme": "histoire",
+      "difficulte": "facile",
+      "temps_de_réponse": 20
+  },
+  {
+      "question": "Qui a été le premier homme à effectuer un vol dans l'espace ?", 
+      "options": ["Neil Armstrong", "Youri Gagarine", "Alan Shepard", "John Glenn"], 
+      "correct": 1, 
+      "theme": "histoire",
+      "difficulte": "facile",
+      "temps_de_réponse": 20
+  },
+  {
+      "question": "Quel pays a été le premier à utiliser des billets de banque en papier ?", 
+      "options": ["Royaume-Uni", "France", "États-Unis", "Chine"], 
+      "correct": 3, 
+      "theme": "histoire",
+      "difficulte": "facile",
+      "temps_de_réponse": 20
+  },
+  {
+      "question": "Qui a écrit 'L'Origine des Espèces' ?", 
+      "options": ["Isaac Newton", "Charles Darwin", "Albert Einstein", "Gregor Mendel"], 
+      "correct": 1, 
+      "theme": "histoire",
+      "difficulte": "facile",
+      "temps_de_réponse": 20
+  },
+  {
+      "question": "Quel était le nom du cheval de Napoléon Bonaparte ?", 
+      "options": ["Bucéphale", "Marengo", "Pégase", "Incitatus"], 
+      "correct": 1, 
+      "theme": "histoire",
+      "difficulte": "facile",
+      "temps_de_réponse": 20
+  },
+  {
+      "question": "Qui a été le premier roi des Francs ?", 
+      "options": ["Charlemagne", "Clovis", "Dagobert", "Pépin le Bref"], 
+      "correct": 1, 
+      "theme": "histoire",
+      "difficulte": "facile",
+      "temps_de_réponse": 20
+  },
+  {
+      "question": "Quelle était la monnaie utilisée en France avant l'euro ?", 
+      "options": ["Le mark", "La livre", "Le franc", "La peseta"], 
+      "correct": 2, 
+      "theme": "histoire",
+      "difficulte": "facile",
+      "temps_de_réponse": 20
+  },
+  {
+      "question": "Qui a mené la révolution cubaine avec Fidel Castro ?", 
+      "options": ["Hugo Chávez", "Che Guevara", "Salvador Allende", "Juan Perón"], 
+      "correct": 1, 
+      "theme": "histoire",
+      "difficulte": "facile",
+      "temps_de_réponse": 20
+  },
+  {
+      "question": "Quel roi d'Angleterre a eu six épouses ?", 
+      "options": ["Henri V", "Henri VI", "Henri VII", "Henri VIII"], 
+      "correct": 3, 
+      "theme": "histoire",
+      "difficulte": "facile",
+      "temps_de_réponse": 20
+  },
+  {
+      "question": "Quelle ville a accueilli les premiers Jeux Olympiques modernes en 1896 ?", 
+      "options": ["Paris", "Athènes", "Londres", "Rome"], 
+      "correct": 1, 
+      "theme": "histoire",
+      "difficulte": "facile",
+      "temps_de_réponse": 20
+  },
+
+
+
+  {
+      "question": "En quelle année a débuté la guerre de Cent Ans ?",
+      "options": ["1337", "1346", "1356", "1415"],
+      "correct": 0,
+      "theme": "histoire",
+      "difficulte": "moyen",
+      "temps_de_réponse": 15
+  },
+  {
+      "question": "Qui était le Premier Consul avant de devenir empereur des Français ?",
+      "options": ["Louis XIV", "Louis XVI", "Napoléon Bonaparte", "Charles de Gaulle"],
+      "correct": 2,
+      "theme": "histoire",
+      "difficulte": "moyen",
+      "temps_de_réponse": 15
+  },
+  {
+      "question": "Quel empereur romain a construit un mur en Bretagne (Angleterre actuelle) ?",
+      "options": ["Jules César", "Auguste", "Hadrien", "Néron"],
+      "correct": 2,
+      "theme": "histoire",
+      "difficulte": "moyen",
+      "temps_de_réponse": 15
+  },
+  {
+      "question": "Quelle bataille navale en 1805 a confirmé la suprématie britannique sur les mers ?",
+      "options": ["Aboukir", "Trafalgar", "Austerlitz", "Waterloo"],
+      "correct": 1,
+      "theme": "histoire",
+      "difficulte": "moyen",
+      "temps_de_réponse": 15
+  },
+  {
+      "question": "Qui était le chancelier allemand lors du déclenchement de la Première Guerre mondiale ?",
+      "options": ["Otto von Bismarck", "Theobald von Bethmann-Hollweg", "Friedrich Ebert", "Gustav Stresemann"],
+      "correct": 1,
+      "theme": "histoire",
+      "difficulte": "moyen",
+      "temps_de_réponse": 15
+  },
+  {
+      "question": "En quelle année a eu lieu la révolution russe qui a renversé le régime tsariste ?",
+      "options": ["1905", "1917", "1921", "1924"],
+      "correct": 1,
+      "theme": "histoire",
+      "difficulte": "moyen",
+      "temps_de_réponse": 15
+  },
+  {
+      "question": "Quel traité a mis fin à la guerre de Trente Ans en 1648 ?",
+      "options": ["Traité de Paris", "Traité de Versailles", "Traité de Westphalie", "Traité d'Utrecht"],
+      "correct": 2,
+      "theme": "histoire",
+      "difficulte": "moyen",
+      "temps_de_réponse": 15
+  },
+  {
+      "question": "Qui était le président américain lors de la crise des missiles de Cuba ?",
+      "options": ["Harry Truman", "Dwight Eisenhower", "John F. Kennedy", "Lyndon B. Johnson"],
+      "correct": 2,
+      "theme": "histoire",
+      "difficulte": "moyen",
+      "temps_de_réponse": 15
+  },
+  {
+      "question": "Quel sultan ottoman a conquis Constantinople en 1453 ?",
+      "options": ["Mehmed II", "Soliman le Magnifique", "Selim Ier", "Murad II"],
+      "correct": 0,
+      "theme": "histoire",
+      "difficulte": "moyen",
+      "temps_de_réponse": 15
+  },
+  {
+      "question": "Quelle dynastie a régné sur la France de 987 à 1328 ?",
+      "options": ["Les Mérovingiens", "Les Carolingiens", "Les Capétiens", "Les Valois"],
+      "correct": 2,
+      "theme": "histoire",
+      "difficulte": "moyen",
+      "temps_de_réponse": 15
+  },
+  {
+      "question": "Qui était le dirigeant soviétique lors de la construction du mur de Berlin ?",
+      "options": ["Staline", "Khrouchtchev", "Brejnev", "Gorbatchev"],
+      "correct": 1,
+      "theme": "histoire",
+      "difficulte": "moyen",
+      "temps_de_réponse": 15
+  },
+  {
+      "question": "Quel roi de France a été surnommé 'Le Bien-Aimé' avant de devenir impopulaire ?",
+      "options": ["Louis XIV", "Louis XV", "Louis XVI", "Henri IV"],
+      "correct": 1,
+      "theme": "histoire",
+      "difficulte": "moyen",
+      "temps_de_réponse": 15
+  },
+  {
+      "question": "Quelle était la capitale de l'Empire byzantin ?",
+      "options": ["Rome", "Athènes", "Constantinople", "Alexandrie"],
+      "correct": 2,
+      "theme": "histoire",
+      "difficulte": "moyen",
+      "temps_de_réponse": 15
+  },
+  {
+      "question": "En quelle année a eu lieu la révolte des Boxers en Chine ?",
+      "options": ["1857", "1889", "1900", "1911"],
+      "correct": 2,
+      "theme": "histoire",
+      "difficulte": "moyen",
+      "temps_de_réponse": 15
+  },
+  {
+      "question": "Quel général carthaginois a traversé les Alpes avec des éléphants pour attaquer Rome ?",
+      "options": ["Hamilcar", "Hannibal", "Hasdrubal", "Magon"],
+      "correct": 1,
+      "theme": "histoire",
+      "difficulte": "moyen",
+      "temps_de_réponse": 15
+  },
+  {
+      "question": "Qui était le dirigeant de l'Allemagne nazie lors de la Seconde Guerre mondiale ?",
+      "options": ["Adolf Hitler", "Hermann Göring", "Joseph Goebbels", "Heinrich Himmler"],
+      "correct": 0,
+      "theme": "histoire",
+      "difficulte": "moyen",
+      "temps_de_réponse": 15
+  },
+  {
+      "question": "Quelle dynastie a régné sur la Chine de 1644 à 1912 ?",
+      "options": ["Ming", "Han", "Tang", "Qing"],
+      "correct": 3,
+      "theme": "histoire",
+      "difficulte": "moyen",
+      "temps_de_réponse": 15
+  },
+  {
+      "question": "Quel mouvement artistique et littéraire français du XIXe siècle met l'accent sur l'émotion et l'imagination ?",
+      "options": ["Classicisme", "Réalisme", "Romantisme", "Naturalisme"],
+      "correct": 2,
+      "theme": "histoire",
+      "difficulte": "moyen",
+      "temps_de_réponse": 15
+  },
+  {
+      "question": "Quelle bataille de 1815 a mis fin au règne de Napoléon Bonaparte ?",
+      "options": ["Austerlitz", "Wagram", "Leipzig", "Waterloo"],
+      "correct": 3,
+      "theme": "histoire",
+      "difficulte": "moyen",
+      "temps_de_réponse": 15
+  },
+  {
+      "question": "Quel était le nom du projet américain qui a développé les premières bombes atomiques ?",
+      "options": ["Projet Manhattan", "Opération Overlord", "Projet Apollo", "Opération Paperclip"],
+      "correct": 0,
+      "theme": "histoire",
+      "difficulte": "moyen",
+      "temps_de_réponse": 15
+  },
+  {
+      "question": "Qui était le premier shogun du Japon ?",
+      "options": ["Tokugawa Ieyasu", "Oda Nobunaga", "Minamoto no Yoritomo", "Toyotomi Hideyoshi"],
+      "correct": 2,
+      "theme": "histoire",
+      "difficulte": "moyen",
+      "temps_de_réponse": 15
+  },
+  {
+      "question": "Quelle révolte paysanne a secoué la France en 1358 ?",
+      "options": ["La Fronde", "La Grande Peur", "La Jacquerie", "La révolte des Croquants"],
+      "correct": 2,
+      "theme": "histoire",
+      "difficulte": "moyen",
+      "temps_de_réponse": 15
+  },
+  {
+      "question": "En quelle année l'Espagne est-elle entrée dans l'Union européenne ?",
+      "options": ["1957", "1973", "1986", "1995"],
+      "correct": 2,
+      "theme": "histoire",
+      "difficulte": "moyen",
+      "temps_de_réponse": 15
+  },
+  {
+      "question": "Quel philosophe français a écrit 'Le Contrat social' ?",
+      "options": ["Voltaire", "Montesquieu", "Rousseau", "Diderot"],
+      "correct": 2,
+      "theme": "histoire",
+      "difficulte": "moyen",
+      "temps_de_réponse": 15
+  },
+  {
+      "question": "Qui était le premier secrétaire général des Nations Unies ?",
+      "options": ["Dag Hammarskjöld", "U Thant", "Trygve Lie", "Kurt Waldheim"],
+      "correct": 2,
+      "theme": "histoire",
+      "difficulte": "moyen",
+      "temps_de_réponse": 15
+  },
+  {
+      "question": "Quelle bataille de 1942 a marqué un tournant sur le front Est durant la Seconde Guerre mondiale ?",
+      "options": ["Koursk", "Stalingrad", "Moscou", "Leningrad"],
+      "correct": 1,
+      "theme": "histoire",
+      "difficulte": "moyen",
+      "temps_de_réponse": 15
+  },
+  {
+      "question": "Quel accord a mis fin à la guerre du Vietnam en 1973 ?",
+      "options": ["Accords de Genève", "Accords de Paris", "Accords de Camp David", "Accords de Yalta"],
+      "correct": 1,
+      "theme": "histoire",
+      "difficulte": "moyen",
+      "temps_de_réponse": 15
+  },
+  {
+      "question": "Qui a succédé à Staline à la tête de l'URSS ?",
+      "options": ["Leonid Brejnev", "Nikita Khrouchtchev", "Mikhaïl Gorbatchev", "Youri Andropov"],
+      "correct": 1,
+      "theme": "histoire",
+      "difficulte": "moyen",
+      "temps_de_réponse": 15
+  },
+  {
+      "question": "En quelle année l'Algérie a-t-elle obtenu son indépendance de la France ?",
+      "options": ["1954", "1958", "1962", "1968"],
+      "correct": 2,
+      "theme": "histoire",
+      "difficulte": "moyen",
+      "temps_de_réponse": 15
+  },
+  {
+      "question": "Quel événement a déclenché la guerre d'indépendance américaine ?",
+      "options": ["La Boston Tea Party", "Le massacre de Boston", "La bataille de Lexington", "Le traité de Paris"],
+      "correct": 0,
+      "theme": "histoire",
+      "difficulte": "moyen",
+      "temps_de_réponse": 15
+  },
+  {
+      "question": "Qui était le chef du gouvernement britannique pendant la majeure partie de la Seconde Guerre mondiale ?",
+      "options": ["Neville Chamberlain", "Winston Churchill", "Clement Attlee", "Anthony Eden"],
+      "correct": 1,
+      "theme": "histoire",
+      "difficulte": "moyen",
+      "temps_de_réponse": 15
+  },
+  {
+      "question": "Quelle est la dynastie qui a succédé aux Carolingiens sur le trône de France ?",
+      "options": ["Les Capétiens", "Les Valois", "Les Bourbons", "Les Mérovingiens"],
+      "correct": 0,
+      "theme": "histoire",
+      "difficulte": "moyen",
+      "temps_de_réponse": 15
+  },
+  {
+      "question": "Quel événement est connu sous le nom de 'Nuit de Cristal' en 1938 ?",
+      "options": ["L'annexion de l'Autriche", "Des pogroms antisémites en Allemagne", "La signature du pacte germano-soviétique", "L'invasion de la Pologne"],
+      "correct": 1,
+      "theme": "histoire",
+      "difficulte": "moyen",
+      "temps_de_réponse": 15
+  },
+  {
+      "question": "Qui a été le premier gouverneur général de l'Inde britannique ?",
+      "options": ["Robert Clive", "Warren Hastings", "Charles Cornwallis", "Louis Mountbatten"],
+      "correct": 1,
+      "theme": "histoire",
+      "difficulte": "moyen",
+      "temps_de_réponse": 15
+  },
+  {
+      "question": "Quel roi de France a été exécuté pendant la Révolution française ?",
+      "options": ["Louis XIV", "Louis XV", "Louis XVI", "Charles X"],
+      "correct": 2,
+      "theme": "histoire",
+      "difficulte": "moyen",
+      "temps_de_réponse": 15
+  },
+  {
+      "question": "Quelle bataille navale de 1571 a opposé la Sainte-Ligue à l'Empire ottoman ?",
+      "options": ["Trafalgar", "Lépante", "Aboukir", "Tsushima"],
+      "correct": 1,
+      "theme": "histoire",
+      "difficulte": "moyen",
+      "temps_de_réponse": 15
+  },
+  {
+      "question": "Qui était le président des États-Unis pendant la guerre de Corée ?",
+      "options": ["Franklin D. Roosevelt", "Harry S. Truman", "Dwight D. Eisenhower", "John F. Kennedy"],
+      "correct": 1,
+      "theme": "histoire",
+      "difficulte": "moyen",
+      "temps_de_réponse": 15
+  },
+  {
+      "question": "Quelle était la capitale du Saint-Empire romain germanique ?",
+      "options": ["Berlin", "Vienne", "Munich", "Prague"],
+      "correct": 1,
+      "theme": "histoire",
+      "difficulte": "moyen",
+      "temps_de_réponse": 15
+  },
+  {
+      "question": "En quelle année l'URSS a-t-elle lancé le premier satellite artificiel, Spoutnik 1 ?",
+      "options": ["1953", "1957", "1961", "1969"],
+      "correct": 1,
+      "theme": "histoire",
+      "difficulte": "moyen",
+      "temps_de_réponse": 15
+  },
+  {
+      "question": "Quel était le nom de la politique lancée par Mikhaïl Gorbatchev pour restructurer l'économie soviétique ?",
+      "options": ["Glasnost", "Perestroïka", "Collectivisation", "Détente"],
+      "correct": 1,
+      "theme": "histoire",
+      "difficulte": "moyen",
+      "temps_de_réponse": 15
+  },
+
+
+  {
+      "question": "En quelle année a eu lieu la bataille de Zama, marquant la fin de la deuxième guerre punique ?",
+      "options": ["202 av. J.-C.", "212 av. J.-C.", "196 av. J.-C.", "186 av. J.-C."],
+      "correct": 0,
+      "theme": "histoire",
+      "difficulte": "difficile",
+      "temps_de_réponse": 10
+  },
+  {
+      "question": "Qui était le gouverneur romain de la Judée lors de la crucifixion de Jésus-Christ ?",
+      "options": ["Hérode le Grand", "Ponce Pilate", "Quirinius", "Caligula"],
+      "correct": 1,
+      "theme": "histoire",
+      "difficulte": "difficile",
+      "temps_de_réponse": 10
+  },
+  {
+      "question": "Quel était le nom du traité qui a mis fin à la guerre de Trente Ans et a établi le concept de souveraineté des états ?",
+      "options": ["Traité d'Augsbourg", "Traité de Westphalie", "Traité de Nimègue", "Traité de Ryswick"],
+      "correct": 1,
+      "theme": "histoire",
+      "difficulte": "difficile",
+      "temps_de_réponse": 10
+  },
+  {
+      "question": "Lors de quelle bataille navale de 1571 la Sainte Ligue a-t-elle vaincu l'Empire ottoman ?",
+      "options": ["Bataille de Navarin", "Bataille de Lépante", "Bataille de Malte", "Bataille des Dardanelles"],
+      "correct": 1,
+      "theme": "histoire",
+      "difficulte": "difficile",
+      "temps_de_réponse": 10
+  },
+  {
+      "question": "Quel roi de France a promulgué l'édit de Nantes en 1598 ?",
+      "options": ["Henri III", "Henri IV", "Louis XIII", "Louis XIV"],
+      "correct": 1,
+      "theme": "histoire",
+      "difficulte": "difficile",
+      "temps_de_réponse": 10
+  },
+  {
+      "question": "Qui a dirigé la révolte des esclaves à Saint-Domingue en 1791 ?",
+      "options": ["Toussaint Louverture", "Jean-Jacques Dessalines", "Henri Christophe", "Vincent Ogé"],
+      "correct": 0,
+      "theme": "histoire",
+      "difficulte": "difficile",
+      "temps_de_réponse": 10
+  },
+  {
+      "question": "Quelle bataille de 1709 a été une défaite majeure pour Charles XII de Suède face à Pierre le Grand ?",
+      "options": ["Narva", "Poltava", "Riga", "Stockholm"],
+      "correct": 1,
+      "theme": "histoire",
+      "difficulte": "difficile",
+      "temps_de_réponse": 10
+  },
+  {
+      "question": "Quel premier ministre britannique a mené les négociations du Congrès de Berlin en 1878 ?",
+      "options": ["William Gladstone", "Benjamin Disraeli", "Lord Palmerston", "Robert Peel"],
+      "correct": 1,
+      "theme": "histoire",
+      "difficulte": "difficile",
+      "temps_de_réponse": 10
+  },
+  {
+      "question": "Quel était le nom du plan américain de 1947 visant à aider économiquement l'Europe après la Seconde Guerre mondiale ?",
+      "options": ["Plan Marshall", "Plan Dawes", "Plan Schuman", "Plan Molotov"],
+      "correct": 0,
+      "theme": "histoire",
+      "difficulte": "difficile",
+      "temps_de_réponse": 10
+  },
+  {
+      "question": "Qui a été le premier président de la Cinquième République française ?",
+      "options": ["Vincent Auriol", "René Coty", "Charles de Gaulle", "Georges Pompidou"],
+      "correct": 2,
+      "theme": "histoire",
+      "difficulte": "difficile",
+      "temps_de_réponse": 10
+  },
+  {
+      "question": "Quelle dynastie a régné sur l'Empire byzantin de 1081 à 1185 ?",
+      "options": ["Dynastie macédonienne", "Dynastie des Comnènes", "Dynastie des Paléologues", "Dynastie isaurienne"],
+      "correct": 1,
+      "theme": "histoire",
+      "difficulte": "difficile",
+      "temps_de_réponse": 10
+  },
+  {
+      "question": "Quel traité signé en 1713 a mis fin à la guerre de Succession d'Espagne ?",
+      "options": ["Traité de Ryswick", "Traité d'Utrecht", "Traité de Rastadt", "Traité d'Aix-la-Chapelle"],
+      "correct": 1,
+      "theme": "histoire",
+      "difficulte": "difficile",
+      "temps_de_réponse": 10
+  },
+  {
+      "question": "Qui était le Premier ministre britannique lors de la crise de Suez en 1956 ?",
+      "options": ["Winston Churchill", "Anthony Eden", "Harold Macmillan", "Clement Attlee"],
+      "correct": 1,
+      "theme": "histoire",
+      "difficulte": "difficile",
+      "temps_de_réponse": 10
+  },
+  {
+      "question": "Quelle bataille navale de 1805 a opposé la flotte britannique aux flottes française et espagnole ?",
+      "options": ["Bataille du Nil", "Bataille de Trafalgar", "Bataille des Saintes", "Bataille de Copenhague"],
+      "correct": 1,
+      "theme": "histoire",
+      "difficulte": "difficile",
+      "temps_de_réponse": 10
+  },
+  {
+      "question": "Qui était le vizir ottoman qui a mené le second siège de Vienne en 1683 ?",
+      "options": ["Kara Mustafa", "Köprülü Mehmed", "Sokollu Mehmed", "Ibrahim Pacha"],
+      "correct": 0,
+      "theme": "histoire",
+      "difficulte": "difficile",
+      "temps_de_réponse": 10
+  },
+  {
+      "question": "Quelle dynastie a régné sur la Perse (Iran) de 1501 à 1736 ?",
+      "options": ["Dynastie séleucide", "Dynastie sassanide", "Dynastie safavide", "Dynastie pahlavi"],
+      "correct": 2,
+      "theme": "histoire",
+      "difficulte": "difficile",
+      "temps_de_réponse": 10
+  },
+  {
+      "question": "Quel dirigeant soviétique a lancé la politique de déstalinisation avec le 'Discours secret' de 1956 ?",
+      "options": ["Léonid Brejnev", "Nikita Khrouchtchev", "Youri Andropov", "Mikhaïl Gorbatchev"],
+      "correct": 1,
+      "theme": "histoire",
+      "difficulte": "difficile",
+      "temps_de_réponse": 10
+  },
+  {
+      "question": "Qui était le chef du gouvernement prussien lors de l'unification allemande de 1871 ?",
+      "options": ["Otto von Bismarck", "Friedrich Wilhelm IV", "Guillaume Ier", "Friedrich von Holstein"],
+      "correct": 0,
+      "theme": "histoire",
+      "difficulte": "difficile",
+      "temps_de_réponse": 10
+  },
+  {
+      "question": "En quelle année a eu lieu la bataille de Dien Bien Phu, marquant la défaite française en Indochine ?",
+      "options": ["1950", "1952", "1954", "1956"],
+      "correct": 2,
+      "theme": "histoire",
+      "difficulte": "difficile",
+      "temps_de_réponse": 10
+  },
+  {
+      "question": "Quel roi d'Angleterre a signé la Magna Carta en 1215 ?",
+      "options": ["Richard Cœur de Lion", "Jean sans Terre", "Henri III", "Édouard Ier"],
+      "correct": 1,
+      "theme": "histoire",
+      "difficulte": "difficile",
+      "temps_de_réponse": 10
+  },
+  {
+      "question": "Qui a été le dernier empereur du Saint-Empire romain germanique ?",
+      "options": ["François Ier", "Joseph II", "François II", "Léopold II"],
+      "correct": 2,
+      "theme": "histoire",
+      "difficulte": "difficile",
+      "temps_de_réponse": 10
+  },
+  {
+      "question": "Quel traité signé en 1919 a mis fin à l'état de guerre entre l'Allemagne et les puissances alliées ?",
+      "options": ["Traité de Sèvres", "Traité de Versailles", "Traité de Saint-Germain", "Traité de Trianon"],
+      "correct": 1,
+      "theme": "histoire",
+      "difficulte": "difficile",
+      "temps_de_réponse": 10
+  },
+  {
+      "question": "Qui a dirigé la Phalange espagnole pendant la guerre civile espagnole ?",
+      "options": ["Miguel Primo de Rivera", "José Antonio Primo de Rivera", "Francisco Franco", "Manuel Azaña"],
+      "correct": 1,
+      "theme": "histoire",
+      "difficulte": "difficile",
+      "temps_de_réponse": 10
+  },
+  {
+      "question": "Quel souverain russe a fondé la ville de Saint-Pétersbourg en 1703 ?",
+      "options": ["Pierre le Grand", "Catherine II", "Alexandre Ier", "Nicolas II"],
+      "correct": 0,
+      "theme": "histoire",
+      "difficulte": "difficile",
+      "temps_de_réponse": 10
+  },
+  {
+      "question": "Quelle bataille de 1942 est considérée comme le tournant de la guerre du Pacifique ?",
+      "options": ["Bataille de la mer de Corail", "Bataille de Midway", "Bataille de Guadalcanal", "Bataille de Leyte"],
+      "correct": 1,
+      "theme": "histoire",
+      "difficulte": "difficile",
+      "temps_de_réponse": 10
+  },
+  {
+      "question": "Qui a été le premier gouverneur général de l'Inde britannique ?",
+      "options": ["Robert Clive", "Warren Hastings", "Lord Cornwallis", "Lord Wellesley"],
+      "correct": 1,
+      "theme": "histoire",
+      "difficulte": "difficile",
+      "temps_de_réponse": 10
+  },
+  {
+      "question": "Quel empereur byzantin a promulgué le Code Justinien ?",
+      "options": ["Constantin Ier", "Théodose II", "Justinien Ier", "Basile II"],
+      "correct": 2,
+      "theme": "histoire",
+      "difficulte": "difficile",
+      "temps_de_réponse": 10
+  },
+  {
+      "question": "Quelle dynastie a régné sur la Chine pendant la période des Trois Royaumes ?",
+      "options": ["Wei, Shu et Wu", "Han, Jin et Tang", "Qin, Zhou et Han", "Song, Yuan et Ming"],
+      "correct": 0,
+      "theme": "histoire",
+      "difficulte": "difficile",
+      "temps_de_réponse": 10
+  },
+  {
+      "question": "Qui était le chef de l'État français lors de la signature des accords d'Évian en 1962 ?",
+      "options": ["Vincent Auriol", "René Coty", "Charles de Gaulle", "Georges Pompidou"],
+      "correct": 2,
+      "theme": "histoire",
+      "difficulte": "difficile",
+      "temps_de_réponse": 10
+  },
+  {
+      "question": "Quel général carthaginois a conduit ses troupes à travers les Alpes pour attaquer Rome ?",
+      "options": ["Hamilcar Barca", "Hannibal Barca", "Hasdrubal Barca", "Magon Barca"],
+      "correct": 1,
+      "theme": "histoire",
+      "difficulte": "difficile",
+      "temps_de_réponse": 10
+  },
+  {
+      "question": "Quelle était la capitale du royaume des Vandales en Afrique du Nord ?",
+      "options": ["Carthage", "Hippone", "Cirta", "Leptis Magna"],
+      "correct": 0,
+      "theme": "histoire",
+      "difficulte": "difficile",
+      "temps_de_réponse": 10
+  },
+  {
+      "question": "Quel empereur romain a divisé l'empire en deux parties administratives en 395 ?",
+      "options": ["Constantin Ier", "Théodose Ier", "Dioclétien", "Valentinien Ier"],
+      "correct": 1,
+      "theme": "histoire",
+      "difficulte": "difficile",
+      "temps_de_réponse": 10
+  },
+  {
+      "question": "Qui a été le premier président de la République de Turquie en 1923 ?",
+      "options": ["Ismet Inönü", "Mustafa Kemal Atatürk", "Celal Bayar", "Adnan Menderes"],
+      "correct": 1,
+      "theme": "histoire",
+      "difficulte": "difficile",
+      "temps_de_réponse": 10
+  },
+  {
+      "question": "Quelle période historique japonaise a débuté avec la restauration de Meiji en 1868 ?",
+      "options": ["Période Edo", "Période Meiji", "Période Taishō", "Période Shōwa"],
+      "correct": 1,
+      "theme": "histoire",
+      "difficulte": "difficile",
+      "temps_de_réponse": 10
+  },
+  {
+      "question": "Qui était le secrétaire d'État américain ayant élaboré la doctrine du containment pendant la guerre froide ?",
+      "options": ["John Foster Dulles", "Dean Acheson", "George Marshall", "Dean Rusk"],
+      "correct": 2,
+      "theme": "histoire",
+      "difficulte": "difficile",
+      "temps_de_réponse": 10
+  },
+  {
+      "question": "Quel événement a provoqué la crise des missiles de Cuba en 1962 ?",
+      "options": ["L'invasion de la baie des Cochons", "L'installation de missiles soviétiques à Cuba", "La visite de Fidel Castro en URSS", "L'embargo américain contre Cuba"],
+      "correct": 1,
+      "theme": "histoire",
+      "difficulte": "difficile",
+      "temps_de_réponse": 10
+  },
+  {
+      "question": "Quel roi de France a été surnommé 'le Roi Soleil' ?",
+      "options": ["Louis XIII", "Louis XIV", "Louis XV", "Louis XVI"],
+      "correct": 1,
+      "theme": "histoire",
+      "difficulte": "difficile",
+      "temps_de_réponse": 10
+  },
+  {
+      "question": "Quelle bataille de 1260 a vu la défaite des Mongols face aux Mamelouks ?",
+      "options": ["Bataille d'Aïn Jalout", "Bataille de Koulikovo", "Bataille de Mohi", "Bataille de Liegnitz"],
+      "correct": 0,
+      "theme": "histoire",
+      "difficulte": "difficile",
+      "temps_de_réponse": 10
+  },
+  {
+      "question": "Qui était le chef d'état-major de l'armée allemande pendant la Première Guerre mondiale ?",
+      "options": ["Paul von Hindenburg", "Erich Ludendorff", "Helmuth von Moltke", "Erich von Falkenhayn"],
+      "correct": 2,
+      "theme": "histoire",
+      "difficulte": "difficile",
+      "temps_de_réponse": 10
+  },
+  {
+      "question": "Quel traité de 1648 a mis fin à la guerre de Quatre-Vingts Ans entre l'Espagne et les Provinces-Unies ?",
+      "options": ["Traité de Münster", "Traité de Westphalie", "Traité des Pyrénées", "Traité de Nimègue"],
+      "correct": 0,
+      "theme": "histoire",
+      "difficulte": "difficile",
+      "temps_de_réponse": 10
+  },
+ 
+  
+    {
+      "question": "Quelle est la capitale de la France ?",
+      "options": ["Lyon", "Bordeaux", "Paris", "Marseille"],
+      "correct": 2,
+      "theme": "geographie",
+      "difficulte": "facile",
+      "temps_de_reponse": 20
+    },
+    {
+      "question": "Quel est le plus grand océan du monde ?",
+      "options": ["Océan Atlantique", "Océan Indien", "Océan Arctique", "Océan Pacifique"],
+      "correct": 3,
+      "theme": "geographie",
+      "difficulte": "facile",
+      "temps_de_reponse": 20
+    },
+    {
+      "question": "Quel est le plus grand pays du monde en superficie ?",
+      "options": ["Canada", "Russie", "États-Unis", "Chine"],
+      "correct": 1,
+      "theme": "geographie",
+      "difficulte": "facile",
+      "temps_de_reponse": 20
+    },
+    {
+      "question": "Quelle est la capitale de l'Italie ?",
+      "options": ["Milan", "Naples", "Venise", "Rome"],
+      "correct": 3,
+      "theme": "geographie",
+      "difficulte": "facile",
+      "temps_de_reponse": 20
+    },
+    {
+      "question": "Quel est le plus long fleuve du monde ?",
+      "options": ["Nil", "Amazone", "Mississippi", "Yangtsé"],
+      "correct": 0,
+      "theme": "geographie",
+      "difficulte": "facile",
+      "temps_de_reponse": 20
+    },
+    {
+      "question": "Quelle est la capitale de l'Espagne ?",
+      "options": ["Séville", "Madrid", "Barcelone", "Valence"],
+      "correct": 1,
+      "theme": "geographie",
+      "difficulte": "facile",
+      "temps_de_reponse": 20
+    },
+    {
+      "question": "Quel pays a pour capitale Berlin ?",
+      "options": ["Autriche", "Suisse", "Allemagne", "Belgique"],
+      "correct": 2,
+      "theme": "geographie",
+      "difficulte": "facile",
+      "temps_de_reponse": 20
+    },
+    {
+      "question": "Quel est le plus grand désert du monde ?",
+      "options": ["Gobi", "Antarctique", "Kalahari", "Sahara"],
+      "correct": 1,
+      "theme": "geographie",
+      "difficulte": "facile",
+      "temps_de_reponse": 20
+    },
+    {
+      "question": "Quelle est la capitale du Japon ?",
+      "options": ["Kyoto", "Osaka", "Hiroshima", "Tokyo"],
+      "correct": 3,
+      "theme": "geographie",
+      "difficulte": "facile",
+      "temps_de_reponse": 20
+    },
+    {
+      "question": "Quel pays est connu comme le pays du soleil levant ?",
+      "options": ["Corée du Sud", "Japon", "Chine", "Vietnam"],
+      "correct": 1,
+      "theme": "geographie",
+      "difficulte": "facile",
+      "temps_de_reponse": 20
+    },
+    {
+      "question": "Quelle est la capitale du Royaume-Uni ?",
+      "options": ["Liverpool", "Manchester", "Londres", "Édimbourg"],
+      "correct": 2,
+      "theme": "geographie",
+      "difficulte": "facile",
+      "temps_de_reponse": 20
+    },
+    {
+      "question": "Quel est le continent le plus peuplé ?",
+      "options": ["Afrique", "Europe", "Asie", "Amérique du Nord"],
+      "correct": 2,
+      "theme": "geographie",
+      "difficulte": "facile",
+      "temps_de_reponse": 20
+    },
+    {
+      "question": "Quel pays a la forme d'une botte ?",
+      "options": ["Portugal", "Grèce", "Italie", "Turquie"],
+      "correct": 2,
+      "theme": "geographie",
+      "difficulte": "facile",
+      "temps_de_reponse": 20
+    },
+    {
+      "question": "Quelle est la capitale du Canada ?",
+      "options": ["Toronto", "Ottawa", "Montréal", "Vancouver"],
+      "correct": 1,
+      "theme": "geographie",
+      "difficulte": "facile",
+      "temps_de_reponse": 20
+    },
+    {
+      "question": "Quel est le plus petit continent ?",
+      "options": ["Europe", "Antarctique", "Océanie", "Amérique du Sud"],
+      "correct": 2,
+      "theme": "geographie",
+      "difficulte": "facile",
+      "temps_de_reponse": 20
+    },
+    {
+      "question": "Dans quel pays se trouve la ville de New York ?",
+      "options": ["Canada", "Royaume-Uni", "Australie", "États-Unis"],
+      "correct": 3,
+      "theme": "geographie",
+      "difficulte": "facile",
+      "temps_de_reponse": 20
+    },
+    {
+      "question": "Quelle est la plus haute montagne du monde ?",
+      "options": ["K2", "Mont Blanc", "Mont Everest", "Kilimandjaro"],
+      "correct": 2,
+      "theme": "geographie",
+      "difficulte": "facile",
+      "temps_de_reponse": 20
+    },
+    {
+      "question": "Quelle est la capitale de l'Australie ?",
+      "options": ["Sydney", "Melbourne", "Canberra", "Brisbane"],
+      "correct": 2,
+      "theme": "geographie",
+      "difficulte": "facile",
+      "temps_de_reponse": 20
+    },
+    {
+      "question": "Sur quel continent se trouve l'Égypte ?",
+      "options": ["Asie", "Europe", "Moyen-Orient", "Afrique"],
+      "correct": 3,
+      "theme": "geographie",
+      "difficulte": "facile",
+      "temps_de_reponse": 20
+    },
+    {
+      "question": "Quelle est la capitale du Brésil ?",
+      "options": ["Rio de Janeiro", "Brasília", "São Paulo", "Salvador"],
+      "correct": 1,
+      "theme": "geographie",
+      "difficulte": "facile",
+      "temps_de_reponse": 20
+    },
+    {
+      "question": "Quel pays a pour capitale Pékin ?",
+      "options": ["Japon", "Corée du Sud", "Vietnam", "Chine"],
+      "correct": 3,
+      "theme": "geographie",
+      "difficulte": "facile",
+      "temps_de_reponse": 20
+    },
+    {
+      "question": "Quel est le plus grand pays d'Afrique en superficie ?",
+      "options": ["Nigeria", "Algérie", "Égypte", "Afrique du Sud"],
+      "correct": 1,
+      "theme": "geographie",
+      "difficulte": "facile",
+      "temps_de_reponse": 20
+    },
+    {
+      "question": "Quelle mer sépare l'Europe de l'Afrique ?",
+      "options": ["Mer Rouge", "Mer Méditerranée", "Mer Noire", "Mer Baltique"],
+      "correct": 1,
+      "theme": "geographie",
+      "difficulte": "facile",
+      "temps_de_reponse": 20
+    },
+    {
+      "question": "Quelle est la capitale du Portugal ?",
+      "options": ["Porto", "Faro", "Coimbra", "Lisbonne"],
+      "correct": 3,
+      "theme": "geographie",
+      "difficulte": "facile",
+      "temps_de_reponse": 20
+    },
+    {
+      "question": "Quel est le fleuve le plus long d'Europe ?",
+      "options": ["Danube", "Volga", "Rhin", "Seine"],
+      "correct": 1,
+      "theme": "geographie",
+      "difficulte": "facile",
+      "temps_de_reponse": 20
+    },
+    {
+      "question": "Dans quel pays se trouve la Tour Eiffel ?",
+      "options": ["Belgique", "Italie", "France", "Espagne"],
+      "correct": 2,
+      "theme": "geographie",
+      "difficulte": "facile",
+      "temps_de_reponse": 20
+    },
+    {
+      "question": "Quelle est la capitale de la Russie ?",
+      "options": ["Saint-Pétersbourg", "Kiev", "Vladivostok", "Moscou"],
+      "correct": 3,
+      "theme": "geographie",
+      "difficulte": "facile",
+      "temps_de_reponse": 20
+    },
+    {
+      "question": "Quel est le pays le plus peuplé du monde ?",
+      "options": ["Chine", "Inde", "États-Unis", "Indonésie"],
+      "correct": 0,
+      "theme": "geographie",
+      "difficulte": "facile",
+      "temps_de_reponse": 20
+    },
+    {
+      "question": "Quelle est la capitale de l'Irlande ?",
+      "options": ["Belfast", "Cork", "Dublin", "Galway"],
+      "correct": 2,
+      "theme": "geographie",
+      "difficulte": "facile",
+      "temps_de_reponse": 20
+    },
+    {
+      "question": "Quel océan se trouve entre l'Amérique et l'Europe ?",
+      "options": ["Océan Pacifique", "Océan Indien", "Océan Arctique", "Océan Atlantique"],
+      "correct": 3,
+      "theme": "geographie",
+      "difficulte": "facile",
+      "temps_de_reponse": 20
+    },
+    {
+      "question": "Quelle est la langue officielle du Brésil ?",
+      "options": ["Espagnol", "Portugais", "Anglais", "Français"],
+      "correct": 1,
+      "theme": "geographie",
+      "difficulte": "facile",
+      "temps_de_reponse": 20
+    },
+    {
+      "question": "Quelle est la capitale de la Suisse ?",
+      "options": ["Zurich", "Genève", "Berne", "Lausanne"],
+      "correct": 2,
+      "theme": "geographie",
+      "difficulte": "facile",
+      "temps_de_reponse": 20
+    },
+    {
+      "question": "Quel est le plus grand lac d'Afrique ?",
+      "options": ["Lac Tanganyika", "Lac Victoria", "Lac Malawi", "Lac Tchad"],
+      "correct": 1,
+      "theme": "geographie",
+      "difficulte": "facile",
+      "temps_de_reponse": 20
+    },
+    {
+      "question": "Quelle est la capitale de la Belgique ?",
+      "options": ["Anvers", "Bruxelles", "Bruges", "Liège"],
+      "correct": 1,
+      "theme": "geographie",
+      "difficulte": "facile",
+      "temps_de_reponse": 20
+    },
+    {
+      "question": "Quel est le plus grand pays d'Amérique du Sud ?",
+      "options": ["Argentine", "Colombie", "Pérou", "Brésil"],
+      "correct": 3,
+      "theme": "geographie",
+      "difficulte": "facile",
+      "temps_de_reponse": 20
+    },
+    {
+      "question": "Quelle est la capitale des Pays-Bas ?",
+      "options": ["Rotterdam", "La Haye", "Amsterdam", "Utrecht"],
+      "correct": 2,
+      "theme": "geographie",
+      "difficulte": "facile",
+      "temps_de_reponse": 20
+    },
+    {
+      "question": "Quel détroit sépare l'Europe de l'Afrique ?",
+      "options": ["Détroit de Gibraltar", "Détroit du Bosphore", "Détroit de Messine", "Détroit de Malacca"],
+      "correct": 0,
+      "theme": "geographie",
+      "difficulte": "facile",
+      "temps_de_reponse": 20
+    },
+    {
+      "question": "Quelle est la capitale de la Grèce ?",
+      "options": ["Thessalonique", "Rhodes", "Héraklion", "Athènes"],
+      "correct": 3,
+      "theme": "geographie",
+      "difficulte": "facile",
+      "temps_de_reponse": 20
+    },
+    {
+      "question": "Combien de continents y a-t-il sur Terre ?",
+      "options": ["5", "6", "7", "8"],
+      "correct": 2,
+      "theme": "geographie",
+      "difficulte": "facile",
+      "temps_de_reponse": 20
+    },
+    {
+      "question": "Quel pays est situé entre l'Espagne et l'Allemagne ?",
+      "options": ["Suisse", "Italie", "France", "Belgique"],
+      "correct": 2,
+      "theme": "geographie",
+      "difficulte": "facile",
+      "temps_de_reponse": 20
+    },
+    
+    
+      {
+        "question": "Quelle est la capitale du Kazakhstan ?",
+        "options": ["Almaty", "Astana", "Bichkek", "Tachkent"],
+        "correct": 1,
+        "theme": "geographie",
+        "difficulte": "moyen",
+        "temps_de_reponse": 15
+      },
+      {
+        "question": "Quel détroit sépare l'Asie de l'Amérique du Nord ?",
+        "options": ["Détroit de Béring", "Détroit de Gibraltar", "Détroit de Malacca", "Détroit d'Ormuz"],
+        "correct": 0,
+        "theme": "geographie",
+        "difficulte": "moyen",
+        "temps_de_reponse": 15
+      },
+      {
+        "question": "Quelle est la capitale de la Nouvelle-Zélande ?",
+        "options": ["Auckland", "Christchurch", "Sydney", "Wellington"],
+        "correct": 3,
+        "theme": "geographie",
+        "difficulte": "moyen",
+        "temps_de_reponse": 15
+      },
+      {
+        "question": "Dans quel pays se trouve le lac Titicaca ?",
+        "options": ["Chili", "Bolivie et Pérou", "Équateur", "Colombie"],
+        "correct": 1,
+        "theme": "geographie",
+        "difficulte": "moyen",
+        "temps_de_reponse": 15
+      },
+      {
+        "question": "Quelle est la plus haute chute d'eau du monde ?",
+        "options": ["Chutes du Niagara", "Chutes Victoria", "Chutes d'Iguazu", "Salto Angel"],
+        "correct": 3,
+        "theme": "geographie",
+        "difficulte": "moyen",
+        "temps_de_reponse": 15
+      },
+      {
+        "question": "Quelle mer borde la Croatie ?",
+        "options": ["Mer Baltique", "Mer Noire", "Mer Adriatique", "Mer Égée"],
+        "correct": 2,
+        "theme": "geographie",
+        "difficulte": "moyen",
+        "temps_de_reponse": 15
+      },
+      {
+        "question": "Quelle est la capitale du Maroc ?",
+        "options": ["Marrakech", "Rabat", "Casablanca", "Fès"],
+        "correct": 1,
+        "theme": "geographie",
+        "difficulte": "moyen",
+        "temps_de_reponse": 15
+      },
+      {
+        "question": "Quel est le deuxième plus grand pays d'Amérique du Sud ?",
+        "options": ["Argentine", "Colombie", "Pérou", "Venezuela"],
+        "correct": 0,
+        "theme": "geographie",
+        "difficulte": "moyen",
+        "temps_de_reponse": 15
+      },
+      {
+        "question": "Quel est le point le plus bas de la Terre ?",
+        "options": ["Mer Morte", "Lac Assal", "Fosse des Mariannes", "Vallée de la Mort"],
+        "correct": 2,
+        "theme": "geographie",
+        "difficulte": "moyen",
+        "temps_de_reponse": 15
+      },
+      {
+        "question": "Dans quel pays se trouve la ville de Bombay (Mumbai) ?",
+        "options": ["Pakistan", "Bangladesh", "Népal", "Inde"],
+        "correct": 3,
+        "theme": "geographie",
+        "difficulte": "moyen",
+        "temps_de_reponse": 15
+      },
+      {
+        "question": "Quel est le plus grand archipel du monde ?",
+        "options": ["Hawaii", "Indonésie", "Philippines", "Japon"],
+        "correct": 1,
+        "theme": "geographie",
+        "difficulte": "moyen",
+        "temps_de_reponse": 15
+      },
+      {
+        "question": "Quelle est la capitale de la Finlande ?",
+        "options": ["Helsinki", "Stockholm", "Oslo", "Copenhague"],
+        "correct": 0,
+        "theme": "geographie",
+        "difficulte": "moyen",
+        "temps_de_reponse": 15
+      },
+      {
+        "question": "Quel pays est traversé par l'équateur et la ligne de changement de date ?",
+        "options": ["Indonésie", "Philippines", "Kiribati", "Fidji"],
+        "correct": 2,
+        "theme": "geographie",
+        "difficulte": "moyen",
+        "temps_de_reponse": 15
+      },
+      {
+        "question": "Quelle ville est surnommée 'la Venise du Nord' ?",
+        "options": ["Bruges", "Amsterdam", "Stockholm", "Saint-Pétersbourg"],
+        "correct": 3,
+        "theme": "geographie",
+        "difficulte": "moyen",
+        "temps_de_reponse": 15
+      },
+      {
+        "question": "Quel pays possède le plus grand nombre de frontières terrestres ?",
+        "options": ["Russie", "Chine", "Brésil", "Allemagne"],
+        "correct": 1,
+        "theme": "geographie",
+        "difficulte": "moyen",
+        "temps_de_reponse": 15
+      },
+      {
+        "question": "Dans quel océan se trouve Madagascar ?",
+        "options": ["Océan Atlantique", "Océan Indien", "Océan Pacifique", "Mer Méditerranée"],
+        "correct": 1,
+        "theme": "geographie",
+        "difficulte": "moyen",
+        "temps_de_reponse": 15
+      },
+      {
+        "question": "Quel est le point culminant de l'Afrique ?",
+        "options": ["Mont Kenya", "Kilimandjaro", "Mont Elbrouz", "Mont Atlas"],
+        "correct": 1,
+        "theme": "geographie",
+        "difficulte": "moyen",
+        "temps_de_reponse": 15
+      },
+      {
+        "question": "Quelle est la capitale de l'Argentine ?",
+        "options": ["Lima", "Santiago", "Buenos Aires", "Montevideo"],
+        "correct": 2,
+        "theme": "geographie",
+        "difficulte": "moyen",
+        "temps_de_reponse": 15
+      },
+      {
+        "question": "Quel fleuve traverse Budapest ?",
+        "options": ["Danube", "Rhin", "Elbe", "Vistule"],
+        "correct": 0,
+        "theme": "geographie",
+        "difficulte": "moyen",
+        "temps_de_reponse": 15
+      },
+      {
+        "question": "À quelle chaîne de montagnes appartient le Mont Blanc ?",
+        "options": ["Pyrénées", "Carpates", "Apennins", "Alpes"],
+        "correct": 3,
+        "theme": "geographie",
+        "difficulte": "moyen",
+        "temps_de_reponse": 15
+      },
+      {
+        "question": "Quel est le plus grand État des États-Unis en superficie ?",
+        "options": ["Texas", "Californie", "Alaska", "Montana"],
+        "correct": 2,
+        "theme": "geographie",
+        "difficulte": "moyen",
+        "temps_de_reponse": 15
+      },
+      {
+        "question": "Quelle est la capitale de la Thaïlande ?",
+        "options": ["Hanoï", "Bangkok", "Jakarta", "Manille"],
+        "correct": 1,
+        "theme": "geographie",
+        "difficulte": "moyen",
+        "temps_de_reponse": 15
+      },
+      {
+        "question": "Quel canal relie la mer Rouge à la mer Méditerranée ?",
+        "options": ["Canal de Panama", "Canal de Suez", "Canal de Kiel", "Canal de Corinthe"],
+        "correct": 1,
+        "theme": "geographie",
+        "difficulte": "moyen",
+        "temps_de_reponse": 15
+      },
+      {
+        "question": "Quelle est la capitale de l'Ukraine ?",
+        "options": ["Bucarest", "Sofia", "Kiev", "Minsk"],
+        "correct": 2,
+        "theme": "geographie",
+        "difficulte": "moyen",
+        "temps_de_reponse": 15
+      },
+      {
+        "question": "Dans quel pays se trouve la ville de Cracovie ?",
+        "options": ["République tchèque", "Slovaquie", "Hongrie", "Pologne"],
+        "correct": 3,
+        "theme": "geographie",
+        "difficulte": "moyen",
+        "temps_de_reponse": 15
+      },
+      {
+        "question": "Quelle mer borde la Roumanie ?",
+        "options": ["Mer Noire", "Mer Méditerranée", "Mer Baltique", "Mer Adriatique"],
+        "correct": 0,
+        "theme": "geographie",
+        "difficulte": "moyen",
+        "temps_de_reponse": 15
+      },
+      {
+        "question": "Quel est le plus grand lac d'eau douce d'Asie ?",
+        "options": ["Lac Tibériade", "Lac Baïkal", "Lac Balkhach", "Lac Tonlé Sap"],
+        "correct": 1,
+        "theme": "geographie",
+        "difficulte": "moyen",
+        "temps_de_reponse": 15
+      },
+      {
+        "question": "Quelle est la capitale de la Bolivie ?",
+        "options": ["Santa Cruz", "La Paz", "Sucre", "Cochabamba"],
+        "correct": 2,
+        "theme": "geographie",
+        "difficulte": "moyen",
+        "temps_de_reponse": 15
+      },
+      {
+        "question": "Quel est le plus long fleuve d'Asie ?",
+        "options": ["Mékong", "Gange", "Indus", "Yangtsé"],
+        "correct": 3,
+        "theme": "geographie",
+        "difficulte": "moyen",
+        "temps_de_reponse": 15
+      },
+      {
+        "question": "Quelle est la capitale administrative de l'Afrique du Sud ?",
+        "options": ["Pretoria", "Le Cap", "Johannesburg", "Durban"],
+        "correct": 0,
+        "theme": "geographie",
+        "difficulte": "moyen",
+        "temps_de_reponse": 15
+      },
+      {
+        "question": "Quel pays est le plus grand producteur de café au monde ?",
+        "options": ["Colombie", "Brésil", "Vietnam", "Éthiopie"],
+        "correct": 1,
+        "theme": "geographie",
+        "difficulte": "moyen",
+        "temps_de_reponse": 15
+      },
+      {
+        "question": "Quelle ville se trouve à la rencontre de deux continents ?",
+        "options": ["Tanger", "Istanbul", "Port-Saïd", "Gibraltar"],
+        "correct": 1,
+        "theme": "geographie",
+        "difficulte": "moyen",
+        "temps_de_reponse": 15
+      },
+      {
+        "question": "Quel pays est entièrement enclavé à l'intérieur de l'Afrique du Sud ?",
+        "options": ["Namibie", "Zimbabwe", "Lesotho", "Swaziland"],
+        "correct": 2,
+        "theme": "geographie",
+        "difficulte": "moyen",
+        "temps_de_reponse": 15
+      },
+      {
+        "question": "Quel est le plus grand glacier d'Europe ?",
+        "options": ["Aletsch", "Vatnajökull", "Jostedalsbreen", "Mer de Glace"],
+        "correct": 1,
+        "theme": "geographie",
+        "difficulte": "moyen",
+        "temps_de_reponse": 15
+      },
+      {
+        "question": "Dans quel pays se trouve la ville de Porto ?",
+        "options": ["Espagne", "Italie", "Portugal", "Grèce"],
+        "correct": 2,
+        "theme": "geographie",
+        "difficulte": "moyen",
+        "temps_de_reponse": 15
+      },
+      {
+        "question": "Quelle est la monnaie officielle du Japon ?",
+        "options": ["Yuan", "Won", "Yen", "Ringgit"],
+        "correct": 2,
+        "theme": "geographie",
+        "difficulte": "moyen",
+        "temps_de_reponse": 15
+      },
+      {
+        "question": "Quel détroit sépare la Sicile de l'Italie continentale ?",
+        "options": ["Détroit de Messine", "Détroit de Bonifacio", "Détroit d'Otrante", "Détroit de Gibraltar"],
+        "correct": 0,
+        "theme": "geographie",
+        "difficulte": "moyen",
+        "temps_de_reponse": 15
+      },
+      {
+        "question": "Quelle est la capitale de l'Uruguay ?",
+        "options": ["Caracas", "Montevideo", "Asunción", "Lima"],
+        "correct": 1,
+        "theme": "geographie",
+        "difficulte": "moyen",
+        "temps_de_reponse": 15
+      },
+      {
+        "question": "Quel pays africain a pour capitale Addis-Abeba ?",
+        "options": ["Kenya", "Soudan", "Somalie", "Éthiopie"],
+        "correct": 3,
+        "theme": "geographie",
+        "difficulte": "moyen",
+        "temps_de_reponse": 15
+      },
+      {
+        "question": "Quelle est la plus grande île de la Méditerranée ?",
+        "options": ["Sicile", "Chypre", "Corse", "Sardaigne"],
+        "correct": 0,
+        "theme": "geographie",
+        "difficulte": "moyen",
+        "temps_de_reponse": 15
+      },
+      
+
+      
+        {
+          "question": "Quelle ville est la capitale de la province du Yunnan en Chine ?",
+          "options": ["Lijiang", "Kunming", "Dali", "Shangri-La"],
+          "correct": 1,
+          "theme": "geographie",
+          "difficulte": "difficile",
+          "temps_de_reponse": 10
+        },
+        {
+          "question": "Quel est le nom du point le plus au sud du continent africain ?",
+          "options": ["Cap de Bonne-Espérance", "Cap Agulhas", "Cap Sainte-Marie", "Cap Vert"],
+          "correct": 1,
+          "theme": "geographie",
+          "difficulte": "difficile",
+          "temps_de_reponse": 10
+        },
+        {
+          "question": "Quelle est la capitale du Bhoutan ?",
+          "options": ["Punakha", "Gangtok", "Thimphu", "Paro"],
+          "correct": 2,
+          "theme": "geographie",
+          "difficulte": "difficile",
+          "temps_de_reponse": 10
+        },
+        {
+          "question": "Quel est l'atoll le plus grand du monde en termes de superficie de lagon ?",
+          "options": ["Kwajalein", "Rangiroa", "Chuuk", "Christmas"],
+          "correct": 0,
+          "theme": "geographie",
+          "difficulte": "difficile",
+          "temps_de_reponse": 10
+        },
+        {
+          "question": "Quel pays abrite le désert de Dasht-e Lut, l'un des endroits les plus chauds de la Terre ?",
+          "options": ["Pakistan", "Afghanistan", "Turkménistan", "Iran"],
+          "correct": 3,
+          "theme": "geographie",
+          "difficulte": "difficile",
+          "temps_de_reponse": 10
+        },
+        {
+          "question": "Quelle est la capitale du Suriname ?",
+          "options": ["Georgetown", "Paramaribo", "Cayenne", "Boa Vista"],
+          "correct": 1,
+          "theme": "geographie",
+          "difficulte": "difficile",
+          "temps_de_reponse": 10
+        },
+        {
+          "question": "Quelle chaîne de montagnes sépare l'Asie centrale de la Sibérie ?",
+          "options": ["Monts Sayans", "Monts Altaï", "Monts Stanovoy", "Monts Verkhoïansk"],
+          "correct": 0,
+          "theme": "geographie",
+          "difficulte": "difficile",
+          "temps_de_reponse": 10
+        },
+        {
+          "question": "Quelle est la capitale du Tadjikistan ?",
+          "options": ["Samarcande", "Tachkent", "Bichkek", "Douchanbé"],
+          "correct": 3,
+          "theme": "geographie",
+          "difficulte": "difficile",
+          "temps_de_reponse": 10
+        },
+        {
+          "question": "Quel est le point culminant de l'Océanie ?",
+          "options": ["Mont Wilhelm", "Mont Cook", "Puncak Jaya", "Mont Kosciuszko"],
+          "correct": 2,
+          "theme": "geographie",
+          "difficulte": "difficile",
+          "temps_de_reponse": 10
+        },
+        {
+          "question": "Quelle est la capitale du Monténégro ?",
+          "options": ["Cetinje", "Podgorica", "Budva", "Kotor"],
+          "correct": 1,
+          "theme": "geographie",
+          "difficulte": "difficile",
+          "temps_de_reponse": 10
+        },
+        {
+          "question": "Quel est le lac le plus profond d'Amérique du Nord ?",
+          "options": ["Grand Lac de l'Ours", "Lac Crater", "Lac Tahoe", "Lac Great Slave"],
+          "correct": 1,
+          "theme": "geographie",
+          "difficulte": "difficile",
+          "temps_de_reponse": 10
+        },
+        {
+          "question": "Dans quel pays se trouve la dépression de Qattara ?",
+          "options": ["Égypte", "Libye", "Soudan", "Jordanie"],
+          "correct": 0,
+          "theme": "geographie",
+          "difficulte": "difficile",
+          "temps_de_reponse": 10
+        },
+        {
+          "question": "Quelle ville est surnommée 'la perle de l'Adriatique' ?",
+          "options": ["Split", "Venise", "Zadar", "Dubrovnik"],
+          "correct": 3,
+          "theme": "geographie",
+          "difficulte": "difficile",
+          "temps_de_reponse": 10
+        },
+        {
+          "question": "Quel est le plus long estuaire du monde ?",
+          "options": ["Estuaire de la Gironde", "Estuaire du Saint-Laurent", "Estuaire du Rio de la Plata", "Estuaire de l'Amazone"],
+          "correct": 2,
+          "theme": "geographie",
+          "difficulte": "difficile",
+          "temps_de_reponse": 10
+        },
+        {
+          "question": "Quelle est la capitale de la Papouasie-Nouvelle-Guinée ?",
+          "options": ["Suva", "Nouméa", "Port Moresby", "Honiara"],
+          "correct": 2,
+          "theme": "geographie",
+          "difficulte": "difficile",
+          "temps_de_reponse": 10
+        },
+        {
+          "question": "Dans quel pays se trouve le mont Ararat ?",
+          "options": ["Arménie", "Turquie", "Géorgie", "Iran"],
+          "correct": 1,
+          "theme": "geographie",
+          "difficulte": "difficile",
+          "temps_de_reponse": 10
+        },
+        {
+          "question": "Quel est le point le plus bas d'Amérique du Sud ?",
+          "options": ["Laguna del Carbón", "Salar d'Uyuni", "Vallée de la Muerte", "Cuenca de Guairá"],
+          "correct": 0,
+          "theme": "geographie",
+          "difficulte": "difficile",
+          "temps_de_reponse": 10
+        },
+        {
+          "question": "Quel pays compte le plus grand nombre d'îles au monde ?",
+          "options": ["Philippines", "Indonésie", "Suède", "Canada"],
+          "correct": 2,
+          "theme": "geographie",
+          "difficulte": "difficile",
+          "temps_de_reponse": 10
+        },
+        {
+          "question": "Quel est le plus ancien lac d'Europe ?",
+          "options": ["Lac Léman", "Lac Ohrid", "Lac de Côme", "Lac Baïkal"],
+          "correct": 1,
+          "theme": "geographie",
+          "difficulte": "difficile",
+          "temps_de_reponse": 10
+        },
+        {
+          "question": "Quelle est la capitale du Lesotho ?",
+          "options": ["Gaborone", "Mbabane", "Maseru", "Lilongwe"],
+          "correct": 2,
+          "theme": "geographie",
+          "difficulte": "difficile",
+          "temps_de_reponse": 10
+        },
+        {
+          "question": "Quel détroit sépare l'île de Terre-Neuve du Labrador ?",
+          "options": ["Détroit de Davis", "Détroit de Belle Isle", "Détroit d'Hudson", "Détroit de Cabot"],
+          "correct": 1,
+          "theme": "geographie",
+          "difficulte": "difficile",
+          "temps_de_reponse": 10
+        },
+        {
+          "question": "Dans quel pays se trouve le volcan Eyjafjallajökull ?",
+          "options": ["Norvège", "Islande", "Finlande", "Écosse"],
+          "correct": 1,
+          "theme": "geographie",
+          "difficulte": "difficile",
+          "temps_de_reponse": 10
+        },
+        {
+          "question": "Quelle est la capitale de l'État brésilien de Bahia ?",
+          "options": ["Salvador", "Fortaleza", "Recife", "Belém"],
+          "correct": 0,
+          "theme": "geographie",
+          "difficulte": "difficile",
+          "temps_de_reponse": 10
+        },
+        {
+          "question": "Quel est le fleuve qui traverse la ville de Bagdad ?",
+          "options": ["Euphrate", "Jourdain", "Tigre", "Oronte"],
+          "correct": 2,
+          "theme": "geographie",
+          "difficulte": "difficile",
+          "temps_de_reponse": 10
+        },
+        {
+          "question": "Dans quel pays se trouve la ville de Shangri-La (Zhongdian) ?",
+          "options": ["Népal", "Bhoutan", "Tibet", "Chine"],
+          "correct": 3,
+          "theme": "geographie",
+          "difficulte": "difficile",
+          "temps_de_reponse": 10
+        },
+        {
+          "question": "Quelle est la plus grande île du Japon ?",
+          "options": ["Honshu", "Hokkaido", "Kyushu", "Shikoku"],
+          "correct": 0,
+          "theme": "geographie",
+          "difficulte": "difficile",
+          "temps_de_reponse": 10
+        },
+        {
+          "question": "Quel phénomène géologique caractérise la région de Pamukkale en Turquie ?",
+          "options": ["Geysers", "Terrasses de travertin", "Volcans de boue", "Cheminées de fée"],
+          "correct": 1,
+          "theme": "geographie",
+          "difficulte": "difficile",
+          "temps_de_reponse": 10
+        },
+        {
+          "question": "Quelle est la capitale du Vanuatu ?",
+          "options": ["Apia", "Suva", "Nouméa", "Port-Vila"],
+          "correct": 3,
+          "theme": "geographie",
+          "difficulte": "difficile",
+          "temps_de_reponse": 10
+        },
+        {
+          "question": "Quel est le plus grand atoll habité au monde ?",
+          "options": ["Kiritimati", "Rangiroa", "Kwajalein", "Huvadhu"],
+          "correct": 2,
+          "theme": "geographie",
+          "difficulte": "difficile",
+          "temps_de_reponse": 10
+        },
+        {
+          "question": "Quelle ville est la capitale du Mozambique ?",
+          "options": ["Maputo", "Beira", "Quelimane", "Nampula"],
+          "correct": 0,
+          "theme": "geographie",
+          "difficulte": "difficile",
+          "temps_de_reponse": 10
+        },
+        {
+          "question": "Quel est le plus grand lac d'Amérique centrale ?",
+          "options": ["Lac Atitlán", "Lac Izabal", "Lac Nicaragua", "Lac Petén Itzá"],
+          "correct": 2,
+          "theme": "geographie",
+          "difficulte": "difficile",
+          "temps_de_reponse": 10
+        },
+        {
+          "question": "Quelle est la capitale de l'Érythrée ?",
+          "options": ["Djibouti", "Addis-Abeba", "Khartoum", "Asmara"],
+          "correct": 3,
+          "theme": "geographie",
+          "difficulte": "difficile",
+          "temps_de_reponse": 10
+        },
+        {
+          "question": "Quel est le nom du désert qui couvre la majeure partie de la Namibie ?",
+          "options": ["Désert du Kalahari", "Désert du Namib", "Désert de Karoo", "Désert du Chalbi"],
+          "correct": 1,
+          "theme": "geographie",
+          "difficulte": "difficile",
+          "temps_de_reponse": 10
+        },
+        {
+          "question": "Quelle chaîne de montagnes traverse le Venezuela, la Colombie et l'Équateur ?",
+          "options": ["Cordillère des Andes", "Sierra Madre", "Cordillère Centrale", "Sierra Nevada"],
+          "correct": 0,
+          "theme": "geographie",
+          "difficulte": "difficile",
+          "temps_de_reponse": 10
+        },
+        {
+          "question": "Quelle est l'ancienne capitale du Myanmar (Birmanie) ?",
+          "options": ["Yangon", "Mandalay", "Naypyidaw", "Bagan"],
+          "correct": 0,
+          "theme": "geographie",
+          "difficulte": "difficile",
+          "temps_de_reponse": 10
+        },
+        {
+          "question": "Quelle rivière forme une partie de la frontière entre les États-Unis et le Mexique ?",
+          "options": ["Colorado", "Mississippi", "Rio Grande", "Columbia"],
+          "correct": 2,
+          "theme": "geographie",
+          "difficulte": "difficile",
+          "temps_de_reponse": 10
+        },
+        {
+          "question": "Quelle est la capitale du Kirghizistan ?",
+          "options": ["Almaty", "Tachkent", "Astana", "Bichkek"],
+          "correct": 3,
+          "theme": "geographie",
+          "difficulte": "difficile",
+          "temps_de_reponse": 10
+        },
+        {
+          "question": "Dans quel pays se trouve le lac Inle ?",
+          "options": ["Thaïlande", "Myanmar", "Laos", "Vietnam"],
+          "correct": 1,
+          "theme": "geographie",
+          "difficulte": "difficile",
+          "temps_de_reponse": 10
+        },
+        {
+          "question": "Quelle est la plus petite république indépendante du monde ?",
+          "options": ["Vatican", "Monaco", "Nauru", "Saint-Marin"],
+          "correct": 2,
+          "theme": "geographie",
+          "difficulte": "difficile",
+          "temps_de_reponse": 10
+        },
+        {
+          "question": "Dans quel pays se trouve la région de Transylvanie ?",
+          "options": ["Hongrie", "Roumanie", "Bulgarie", "Slovaquie"],
+          "correct": 1,
+          "theme": "geographie",
+          "difficulte": "difficile",
+          "temps_de_reponse": 10
+        },
+        
+
+        
+          {
+            "question": "Quel aliment n'a pas de date de péremption ?",
+            "options": ["Le miel", "Le lait", "Les céréales", "La confiture"],
+            "correct": 0,
+            "theme": "culture",
+            "difficulte": "facile",
+            "temps_de_reponse": 20
+          },
+          {
+            "question": "Quelle est la capitale de la France ?",
+            "options": ["Lyon", "Marseille", "Paris", "Bordeaux"],
+            "correct": 2,
+            "theme": "culture",
+            "difficulte": "facile",
+            "temps_de_reponse": 20
+          },
+          {
+            "question": "Qui a peint La Joconde ?",
+            "options": ["Vincent van Gogh", "Pablo Picasso", "Léonard de Vinci", "Claude Monet"],
+            "correct": 2,
+            "theme": "culture",
+            "difficulte": "facile",
+            "temps_de_reponse": 20
+          },
+          {
+            "question": "Quel est le plus grand océan du monde ?",
+            "options": ["Océan Atlantique", "Océan Pacifique", "Océan Indien", "Océan Arctique"],
+            "correct": 1,
+            "theme": "culture",
+            "difficulte": "facile",
+            "temps_de_reponse": 20
+          },
+          {
+            "question": "Combien y a-t-il de continents sur Terre ?",
+            "options": ["5", "6", "7", "8"],
+            "correct": 2,
+            "theme": "culture",
+            "difficulte": "facile",
+            "temps_de_reponse": 20
+          },
+          {
+            "question": "Quel pays a la forme d'une botte ?",
+            "options": ["Espagne", "Portugal", "Grèce", "Italie"],
+            "correct": 3,
+            "theme": "culture",
+            "difficulte": "facile",
+            "temps_de_reponse": 20
+          },
+          {
+            "question": "Qui a écrit 'Les Misérables' ?",
+            "options": ["Victor Hugo", "Émile Zola", "Albert Camus", "Gustave Flaubert"],
+            "correct": 0,
+            "theme": "culture",
+            "difficulte": "facile",
+            "temps_de_reponse": 20
+          },
+          {
+            "question": "Quel est l'élément chimique le plus abondant dans l'univers ?",
+            "options": ["Oxygène", "Hydrogène", "Carbone", "Fer"],
+            "correct": 1,
+            "theme": "culture",
+            "difficulte": "facile",
+            "temps_de_reponse": 20
+          },
+          {
+            "question": "Quelle planète est connue comme la 'planète rouge' ?",
+            "options": ["Vénus", "Jupiter", "Mars", "Saturne"],
+            "correct": 2,
+            "theme": "culture",
+            "difficulte": "facile",
+            "temps_de_reponse": 20
+          },
+          {
+            "question": "En quelle année a eu lieu la Révolution française ?",
+            "options": ["1789", "1799", "1769", "1779"],
+            "correct": 0,
+            "theme": "culture",
+            "difficulte": "facile",
+            "temps_de_reponse": 20
+          },
+          {
+            "question": "Quel est le plus long fleuve du monde ?",
+            "options": ["Le Nil", "L'Amazone", "Le Mississippi", "Le Yangtsé"],
+            "correct": 0,
+            "theme": "culture",
+            "difficulte": "facile",
+            "temps_de_reponse": 20
+          },
+          {
+            "question": "Qui a composé la 9ème symphonie avec 'L'Hymne à la joie' ?",
+            "options": ["Mozart", "Bach", "Beethoven", "Vivaldi"],
+            "correct": 2,
+            "theme": "culture",
+            "difficulte": "facile",
+            "temps_de_reponse": 20
+          },
+          {
+            "question": "Quel est l'animal le plus rapide du monde ?",
+            "options": ["Le guépard", "L'aigle", "Le dauphin", "Le lévrier"],
+            "correct": 0,
+            "theme": "culture",
+            "difficulte": "facile",
+            "temps_de_reponse": 20
+          },
+          {
+            "question": "Qui a inventé l'ampoule électrique ?",
+            "options": ["Nikola Tesla", "Thomas Edison", "Alexander Graham Bell", "Albert Einstein"],
+            "correct": 1,
+            "theme": "culture",
+            "difficulte": "facile",
+            "temps_de_reponse": 20
+          },
+          {
+            "question": "Quelle est la plus haute montagne du monde ?",
+            "options": ["Le K2", "Le Mont Blanc", "L'Everest", "Le Kilimandjaro"],
+            "correct": 2,
+            "theme": "culture",
+            "difficulte": "facile",
+            "temps_de_reponse": 20
+          },
+          {
+            "question": "Dans quel pays se trouve la ville de Marrakech ?",
+            "options": ["Algérie", "Tunisie", "Maroc", "Égypte"],
+            "correct": 2,
+            "theme": "culture",
+            "difficulte": "facile",
+            "temps_de_reponse": 20
+          },
+          {
+            "question": "Qui a écrit 'Roméo et Juliette' ?",
+            "options": ["Charles Dickens", "William Shakespeare", "Jane Austen", "Oscar Wilde"],
+            "correct": 1,
+            "theme": "culture",
+            "difficulte": "facile",
+            "temps_de_reponse": 20
+          },
+          {
+            "question": "Quel est le plus grand désert du monde ?",
+            "options": ["Le Sahara", "Le désert de Gobi", "L'Antarctique", "Le désert d'Arabie"],
+            "correct": 2,
+            "theme": "culture",
+            "difficulte": "facile",
+            "temps_de_reponse": 20
+          },
+          {
+            "question": "Quel est le symbole chimique de l'or ?",
+            "options": ["Or", "Au", "Ag", "Fe"],
+            "correct": 1,
+            "theme": "culture",
+            "difficulte": "facile",
+            "temps_de_reponse": 20
+          },
+          {
+            "question": "Qui a peint 'La Nuit étoilée' ?",
+            "options": ["Pablo Picasso", "Salvador Dalí", "Vincent van Gogh", "Claude Monet"],
+            "correct": 2,
+            "theme": "culture",
+            "difficulte": "facile",
+            "temps_de_reponse": 20
+          },
+          {
+            "question": "Combien de faces a un dé standard ?",
+            "options": ["4", "6", "8", "12"],
+            "correct": 1,
+            "theme": "culture",
+            "difficulte": "facile",
+            "temps_de_reponse": 20
+          },
+          {
+            "question": "Quelle est la plus grande planète du système solaire ?",
+            "options": ["Saturne", "Jupiter", "Neptune", "Uranus"],
+            "correct": 1,
+            "theme": "culture",
+            "difficulte": "facile",
+            "temps_de_reponse": 20
+          },
+          {
+            "question": "Quel pays a pour capitale Canberra ?",
+            "options": ["Nouvelle-Zélande", "Afrique du Sud", "Australie", "Canada"],
+            "correct": 2,
+            "theme": "culture",
+            "difficulte": "facile",
+            "temps_de_reponse": 20
+          },
+          {
+            "question": "Quel est le nom de la monnaie japonaise ?",
+            "options": ["Yuan", "Won", "Yen", "Ringgit"],
+            "correct": 2,
+            "theme": "culture",
+            "difficulte": "facile",
+            "temps_de_reponse": 20
+          },
+          {
+            "question": "En quelle année Christophe Colomb a-t-il découvert l'Amérique ?",
+            "options": ["1492", "1592", "1392", "1292"],
+            "correct": 0,
+            "theme": "culture",
+            "difficulte": "facile",
+            "temps_de_reponse": 20
+          },
+          {
+            "question": "Quel est l'os le plus long du corps humain ?",
+            "options": ["Le tibia", "Le fémur", "L'humérus", "Le radius"],
+            "correct": 1,
+            "theme": "culture",
+            "difficulte": "facile",
+            "temps_de_reponse": 20
+          },
+          {
+            "question": "Quel est le plus petit pays du monde ?",
+            "options": ["Monaco", "Nauru", "Le Vatican", "Liechtenstein"],
+            "correct": 2,
+            "theme": "culture",
+            "difficulte": "facile",
+            "temps_de_reponse": 20
+          },
+          {
+            "question": "Qui a inventé le téléphone ?",
+            "options": ["Thomas Edison", "Nikola Tesla", "Alexander Graham Bell", "Guglielmo Marconi"],
+            "correct": 2,
+            "theme": "culture",
+            "difficulte": "facile",
+            "temps_de_reponse": 20
+          },
+          {
+            "question": "Quel est le symbole chimique de l'eau ?",
+            "options": ["O2", "H2O", "CO2", "N2"],
+            "correct": 1,
+            "theme": "culture",
+            "difficulte": "facile",
+            "temps_de_reponse": 20
+          },
+          {
+            "question": "Dans quel pays se trouve la tour de Pise ?",
+            "options": ["France", "Espagne", "Italie", "Grèce"],
+            "correct": 2,
+            "theme": "culture",
+            "difficulte": "facile",
+            "temps_de_reponse": 20
+          },
+          {
+            "question": "Qui a écrit 'Le Petit Prince' ?",
+            "options": ["Jules Verne", "Victor Hugo", "Antoine de Saint-Exupéry", "Albert Camus"],
+            "correct": 2,
+            "theme": "culture",
+            "difficulte": "facile",
+            "temps_de_reponse": 20
+          },
+          {
+            "question": "Quel est le plus grand mammifère terrestre ?",
+            "options": ["La girafe", "L'éléphant d'Afrique", "L'hippopotame", "Le rhinocéros"],
+            "correct": 1,
+            "theme": "culture",
+            "difficulte": "facile",
+            "temps_de_reponse": 20
+          },
+          {
+            "question": "Combien de joueurs y a-t-il dans une équipe de football sur le terrain ?",
+            "options": ["9", "10", "11", "12"],
+            "correct": 2,
+            "theme": "culture",
+            "difficulte": "facile",
+            "temps_de_reponse": 20
+          },
+          {
+            "question": "Quelle est la devise des États-Unis ?",
+            "options": ["Dollar", "Euro", "Livre", "Peso"],
+            "correct": 0,
+            "theme": "culture",
+            "difficulte": "facile",
+            "temps_de_reponse": 20
+          },
+          {
+            "question": "Quel organe du corps humain filtre le sang ?",
+            "options": ["Le foie", "Les reins", "La rate", "Le pancréas"],
+            "correct": 1,
+            "theme": "culture",
+            "difficulte": "facile",
+            "temps_de_reponse": 20
+          },
+          {
+            "question": "Quelle est la capitale de l'Espagne ?",
+            "options": ["Barcelone", "Séville", "Madrid", "Valence"],
+            "correct": 2,
+            "theme": "culture",
+            "difficulte": "facile",
+            "temps_de_reponse": 20
+          },
+          {
+            "question": "Qui a peint 'La Persistance de la mémoire' (les montres molles) ?",
+            "options": ["René Magritte", "Pablo Picasso", "Salvador Dalí", "Joan Miró"],
+            "correct": 2,
+            "theme": "culture",
+            "difficulte": "facile",
+            "temps_de_reponse": 20
+          },
+          {
+            "question": "Quel est le plus grand lac d'eau douce au monde ?",
+            "options": ["Le lac Victoria", "Le lac Michigan", "Le lac Baïkal", "Le lac Supérieur"],
+            "correct": 3,
+            "theme": "culture",
+            "difficulte": "facile",
+            "temps_de_reponse": 20
+          },
+          {
+            "question": "Quelle est la langue la plus parlée au monde ?",
+            "options": ["L'anglais", "Le mandarin", "L'espagnol", "L'hindi"],
+            "correct": 1,
+            "theme": "culture",
+            "difficulte": "facile",
+            "temps_de_reponse": 20
+          },
+          {
+            "question": "Qui est l'auteur de 'Harry Potter' ?",
+            "options": ["Stephen King", "J.K. Rowling", "J.R.R. Tolkien", "George R.R. Martin"],
+            "correct": 1,
+            "theme": "culture",
+            "difficulte": "facile",
+            "temps_de_reponse": 20
+          },
+        
+        
+        
+          {
+            "question": "Quel aliment n'a pas de date de péremption ?",
+            "options": ["Le miel", "Le lait", "Les céréales", "La confiture"],
+            "correct": 0,
+            "theme": "culture",
+            "difficulte": "moyen",
+            "temps_de_reponse": 15
+          },
+          {
+            "question": "Qui a écrit 'Les Fleurs du Mal' ?",
+            "options": ["Arthur Rimbaud", "Charles Baudelaire", "Paul Verlaine", "Victor Hugo"],
+            "correct": 1,
+            "theme": "culture",
+            "difficulte": "moyen",
+            "temps_de_reponse": 15
+          },
+          {
+            "question": "En quelle année a été fondée l'Organisation des Nations Unies ?",
+            "options": ["1945", "1948", "1950", "1939"],
+            "correct": 0,
+            "theme": "culture",
+            "difficulte": "moyen",
+            "temps_de_reponse": 15
+          },
+          {
+            "question": "Quel est le nom du plus grand récif corallien du monde ?",
+            "options": ["La Grande Barrière de Corail", "Le Récif de Belize", "Le Récif de la Mer Rouge", "Le Récif des Maldives"],
+            "correct": 0,
+            "theme": "culture",
+            "difficulte": "moyen",
+            "temps_de_reponse": 15
+          },
+          {
+            "question": "Qui a composé 'Les Quatre Saisons' ?",
+            "options": ["Mozart", "Bach", "Vivaldi", "Beethoven"],
+            "correct": 2,
+            "theme": "culture",
+            "difficulte": "moyen",
+            "temps_de_reponse": 15
+          },
+          {
+            "question": "Quelle est la capitale de la Finlande ?",
+            "options": ["Oslo", "Stockholm", "Helsinki", "Copenhague"],
+            "correct": 2,
+            "theme": "culture",
+            "difficulte": "moyen",
+            "temps_de_reponse": 15
+          },
+          {
+            "question": "Quel peintre est connu pour avoir coupé une partie de son oreille ?",
+            "options": ["Pablo Picasso", "Claude Monet", "Salvador Dalí", "Vincent van Gogh"],
+            "correct": 3,
+            "theme": "culture",
+            "difficulte": "moyen",
+            "temps_de_reponse": 15
+          },
+          {
+            "question": "Quel est l'élément chimique dont le symbole est 'Fe' ?",
+            "options": ["Fer", "Fluor", "Francium", "Fermium"],
+            "correct": 0,
+            "theme": "culture",
+            "difficulte": "moyen",
+            "temps_de_reponse": 15
+          },
+          {
+            "question": "Dans quelle ville se trouve le Colisée ?",
+            "options": ["Athènes", "Rome", "Florence", "Naples"],
+            "correct": 1,
+            "theme": "culture",
+            "difficulte": "moyen",
+            "temps_de_reponse": 15
+          },
+          {
+            "question": "Qui était le premier président des États-Unis ?",
+            "options": ["Thomas Jefferson", "George Washington", "Abraham Lincoln", "John Adams"],
+            "correct": 1,
+            "theme": "culture",
+            "difficulte": "moyen",
+            "temps_de_reponse": 15
+          },
+          {
+            "question": "Quel scientifique a formulé la théorie de la relativité ?",
+            "options": ["Isaac Newton", "Albert Einstein", "Stephen Hawking", "Niels Bohr"],
+            "correct": 1,
+            "theme": "culture",
+            "difficulte": "moyen",
+            "temps_de_reponse": 15
+          },
+          {
+            "question": "Quel est le pays ayant la plus grande superficie au monde ?",
+            "options": ["Canada", "Chine", "États-Unis", "Russie"],
+            "correct": 3,
+            "theme": "culture",
+            "difficulte": "moyen",
+            "temps_de_reponse": 15
+          },
+          {
+            "question": "Quel océan se situe entre l'Afrique et l'Australie ?",
+            "options": ["Océan Atlantique", "Océan Pacifique", "Océan Indien", "Océan Arctique"],
+            "correct": 2,
+            "theme": "culture",
+            "difficulte": "moyen",
+            "temps_de_reponse": 15
+          },
+          {
+            "question": "Quel est le nom du processus par lequel les plantes fabriquent leur nourriture ?",
+            "options": ["Photosynthèse", "Respiration", "Digestion", "Fermentation"],
+            "correct": 0,
+            "theme": "culture",
+            "difficulte": "moyen",
+            "temps_de_reponse": 15
+          },
+          {
+            "question": "Quelle est la plus longue rivière d'Europe ?",
+            "options": ["Le Danube", "La Loire", "La Volga", "Le Rhin"],
+            "correct": 2,
+            "theme": "culture",
+            "difficulte": "moyen",
+            "temps_de_reponse": 15
+          },
+          {
+            "question": "Qui a réalisé le film 'Pulp Fiction' ?",
+            "options": ["Steven Spielberg", "Martin Scorsese", "Quentin Tarantino", "Christopher Nolan"],
+            "correct": 2,
+            "theme": "culture",
+            "difficulte": "moyen",
+            "temps_de_reponse": 15
+          },
+          {
+            "question": "Quel pays est connu comme le 'Pays du Soleil Levant' ?",
+            "options": ["Chine", "Corée du Sud", "Thaïlande", "Japon"],
+            "correct": 3,
+            "theme": "culture",
+            "difficulte": "moyen",
+            "temps_de_reponse": 15
+          },
+          {
+            "question": "Dans quelle ville se trouve la Tour Eiffel ?",
+            "options": ["Paris", "Lyon", "Marseille", "Toulouse"],
+            "correct": 0,
+            "theme": "culture",
+            "difficulte": "moyen",
+            "temps_de_reponse": 15
+          },
+          {
+            "question": "Quel écrivain est l'auteur de 'L'Étranger' ?",
+            "options": ["Jean-Paul Sartre", "Albert Camus", "Simone de Beauvoir", "André Malraux"],
+            "correct": 1,
+            "theme": "culture",
+            "difficulte": "moyen",
+            "temps_de_reponse": 15
+          },
+          {
+            "question": "Qui a peint 'Guernica' ?",
+            "options": ["Pablo Picasso", "Salvador Dalí", "Joan Miró", "Francisco Goya"],
+            "correct": 0,
+            "theme": "culture",
+            "difficulte": "moyen",
+            "temps_de_reponse": 15
+          },
+          {
+            "question": "Quel est le métal le plus abondant dans la croûte terrestre ?",
+            "options": ["Fer", "Aluminium", "Cuivre", "Zinc"],
+            "correct": 1,
+            "theme": "culture",
+            "difficulte": "moyen",
+            "temps_de_reponse": 15
+          },
+          {
+            "question": "Quelle est la capitale du Brésil ?",
+            "options": ["São Paulo", "Rio de Janeiro", "Brasília", "Salvador"],
+            "correct": 2,
+            "theme": "culture",
+            "difficulte": "moyen",
+            "temps_de_reponse": 15
+          },
+          {
+            "question": "Qui a écrit '1984' ?",
+            "options": ["Aldous Huxley", "George Orwell", "Ray Bradbury", "H.G. Wells"],
+            "correct": 1,
+            "theme": "culture",
+            "difficulte": "moyen",
+            "temps_de_reponse": 15
+          },
+          {
+            "question": "Quel est le plus grand archipel du monde ?",
+            "options": ["Les Philippines", "L'Indonésie", "Les Maldives", "Le Japon"],
+            "correct": 1,
+            "theme": "culture",
+            "difficulte": "moyen",
+            "temps_de_reponse": 15
+          },
+          {
+            "question": "Quelle est la monnaie officielle du Royaume-Uni ?",
+            "options": ["L'Euro", "Le Franc", "La Livre sterling", "Le Dollar"],
+            "correct": 2,
+            "theme": "culture",
+            "difficulte": "moyen",
+            "temps_de_reponse": 15
+          },
+          {
+            "question": "Qui a découvert la pénicilline ?",
+            "options": ["Louis Pasteur", "Alexander Fleming", "Marie Curie", "Robert Koch"],
+            "correct": 1,
+            "theme": "culture",
+            "difficulte": "moyen",
+            "temps_de_reponse": 15
+          },
+          {
+            "question": "Quel est le nom de la plus grande chaîne de montagnes sous-marines ?",
+            "options": ["La Dorsale médio-atlantique", "La Fosse des Mariannes", "La Grande Barrière de corail", "Les Andes sous-marines"],
+            "correct": 0,
+            "theme": "culture",
+            "difficulte": "moyen",
+            "temps_de_reponse": 15
+          },
+          {
+            "question": "Qui a écrit 'Crime et Châtiment' ?",
+            "options": ["Léon Tolstoï", "Anton Tchekhov", "Fiodor Dostoïevski", "Ivan Tourgueniev"],
+            "correct": 2,
+            "theme": "culture",
+            "difficulte": "moyen",
+            "temps_de_reponse": 15
+          },
+          {
+            "question": "Quel est l'instrument de musique qui possède 88 touches ?",
+            "options": ["L'orgue", "Le piano", "Le clavecin", "Le synthétiseur"],
+            "correct": 1,
+            "theme": "culture",
+            "difficulte": "moyen",
+            "temps_de_reponse": 15
+          },
+          {
+            "question": "Dans quelle ville se trouve le siège de l'UNESCO ?",
+            "options": ["New York", "Genève", "Paris", "Bruxelles"],
+            "correct": 2,
+            "theme": "culture",
+            "difficulte": "moyen",
+            "temps_de_reponse": 15
+          },
+          {
+            "question": "Qui a dirigé l'expédition qui a fait le premier tour du monde ?",
+            "options": ["Christophe Colomb", "Ferdinand Magellan", "James Cook", "Vasco de Gama"],
+            "correct": 1,
+            "theme": "culture",
+            "difficulte": "moyen",
+            "temps_de_reponse": 15
+          },
+          {
+            "question": "Quelle est la plus ancienne université d'Europe ?",
+            "options": ["Université d'Oxford", "Université de Paris", "Université de Bologne", "Université de Salamanque"],
+            "correct": 2,
+            "theme": "culture",
+            "difficulte": "moyen",
+            "temps_de_reponse": 15
+          },
+          {
+            "question": "Quel philosophe grec était le maître d'Alexandre le Grand ?",
+            "options": ["Socrate", "Platon", "Aristote", "Épicure"],
+            "correct": 2,
+            "theme": "culture",
+            "difficulte": "moyen",
+            "temps_de_reponse": 15
+          },
+          {
+            "question": "Quel est le plus grand désert chaud du monde ?",
+            "options": ["Le désert de Gobi", "Le désert d'Arabie", "Le désert du Sahara", "Le désert d'Atacama"],
+            "correct": 2,
+            "theme": "culture",
+            "difficulte": "moyen",
+            "temps_de_reponse": 15
+          },
+          {
+            "question": "Qui a inventé le télescope ?",
+            "options": ["Galilée", "Hans Lippershey", "Isaac Newton", "Johannes Kepler"],
+            "correct": 1,
+            "theme": "culture",
+            "difficulte": "moyen",
+            "temps_de_reponse": 15
+          },
+          {
+            "question": "Quel écrivain français a écrit 'Les Trois Mousquetaires' ?",
+            "options": ["Victor Hugo", "Alexandre Dumas", "Gustave Flaubert", "Émile Zola"],
+            "correct": 1,
+            "theme": "culture",
+            "difficulte": "moyen",
+            "temps_de_reponse": 15
+          },
+          {
+            "question": "Quelle est la plus haute chute d'eau du monde ?",
+            "options": ["Les chutes du Niagara", "Les chutes Victoria", "Les chutes d'Iguazu", "Le Salto Angel"],
+            "correct": 3,
+            "theme": "culture",
+            "difficulte": "moyen",
+            "temps_de_reponse": 15
+          },
+          {
+            "question": "Quel est le nom du premier satellite artificiel lancé dans l'espace ?",
+            "options": ["Apollo", "Spoutnik", "Hubble", "Voyager"],
+            "correct": 1,
+            "theme": "culture",
+            "difficulte": "moyen",
+            "temps_de_reponse": 15
+          },
+          {
+            "question": "Qui a composé l'opéra 'La Flûte enchantée' ?",
+            "options": ["Verdi", "Mozart", "Wagner", "Puccini"],
+            "correct": 1,
+            "theme": "culture",
+            "difficulte": "moyen",
+            "temps_de_reponse": 15
+          },
+          {
+            "question": "Quel pays a pour capitale Wellington ?",
+            "options": ["Australie", "Nouvelle-Zélande", "Irlande", "Canada"],
+            "correct": 1,
+            "theme": "culture",
+            "difficulte": "moyen",
+            "temps_de_reponse": 15
+          },
+
+     
+          
+            {
+              "question": "Quel aliment n'a pas de date de péremption ?",
+              "options": ["Le miel", "Le lait", "Les céréales", "La confiture"],
+              "correct": 0,
+              "theme": "culture",
+              "difficulte": "difficile",
+              "temps_de_reponse": 10
+            },
+            {
+              "question": "Quel physicien a formulé le principe d'incertitude en mécanique quantique ?",
+              "options": ["Niels Bohr", "Werner Heisenberg", "Erwin Schrödinger", "Max Planck"],
+              "correct": 1,
+              "theme": "culture",
+              "difficulte": "difficile",
+              "temps_de_reponse": 10
+            },
+            {
+              "question": "Quel est le nom du compositeur de l'opéra 'Parsifal' ?",
+              "options": ["Giuseppe Verdi", "Richard Wagner", "Wolfgang Amadeus Mozart", "Giacomo Puccini"],
+              "correct": 1,
+              "theme": "culture",
+              "difficulte": "difficile",
+              "temps_de_reponse": 10
+            },
+            {
+              "question": "Qui est l'auteur de l'œuvre philosophique 'Phénoménologie de l'Esprit' ?",
+              "options": ["Emmanuel Kant", "Friedrich Nietzsche", "Georg Wilhelm Friedrich Hegel", "Jean-Paul Sartre"],
+              "correct": 2,
+              "theme": "culture",
+              "difficulte": "difficile",
+              "temps_de_reponse": 10
+            },
+            {
+              "question": "Dans quel pays se trouve le site archéologique d'Angkor Wat ?",
+              "options": ["Thaïlande", "Vietnam", "Cambodge", "Laos"],
+              "correct": 2,
+              "theme": "culture",
+              "difficulte": "difficile",
+              "temps_de_reponse": 10
+            },
+            {
+              "question": "Quel est le plus ancien théâtre encore en activité dans le monde ?",
+              "options": ["La Comédie-Française", "Le Teatro Olimpico", "Le Globe Theatre", "L'Opéra de Vienne"],
+              "correct": 1,
+              "theme": "culture",
+              "difficulte": "difficile",
+              "temps_de_reponse": 10
+            },
+            {
+              "question": "Qui a peint 'Les Ménines' ?",
+              "options": ["Diego Vélasquez", "Francisco de Goya", "El Greco", "Bartolomé Esteban Murillo"],
+              "correct": 0,
+              "theme": "culture",
+              "difficulte": "difficile",
+              "temps_de_reponse": 10
+            },
+            {
+              "question": "Quelle dynastie a régné sur la Chine de 1368 à 1644 ?",
+              "options": ["Han", "Tang", "Ming", "Qing"],
+              "correct": 2,
+              "theme": "culture",
+              "difficulte": "difficile",
+              "temps_de_reponse": 10
+            },
+            {
+              "question": "Qui a écrit le roman 'À la recherche du temps perdu' ?",
+              "options": ["André Gide", "Marcel Proust", "Albert Camus", "Gustave Flaubert"],
+              "correct": 1,
+              "theme": "culture",
+              "difficulte": "difficile",
+              "temps_de_reponse": 10
+            },
+            {
+              "question": "Quelle est l'année de la première publication du 'Capital' de Karl Marx ?",
+              "options": ["1848", "1867", "1883", "1890"],
+              "correct": 1,
+              "theme": "culture",
+              "difficulte": "difficile",
+              "temps_de_reponse": 10
+            },
+            {
+              "question": "Quel scientifique a découvert la structure en double hélice de l'ADN avec James Watson ?",
+              "options": ["Rosalind Franklin", "Francis Crick", "Linus Pauling", "Maurice Wilkins"],
+              "correct": 1,
+              "theme": "culture",
+              "difficulte": "difficile",
+              "temps_de_reponse": 10
+            },
+            {
+              "question": "Quelle est la capitale du Kazakhstan ?",
+              "options": ["Almaty", "Noursoultan", "Tachkent", "Bichkek"],
+              "correct": 1,
+              "theme": "culture",
+              "difficulte": "difficile",
+              "temps_de_reponse": 10
+            },
+            {
+              "question": "Qui a composé 'Le Sacre du Printemps' ?",
+              "options": ["Claude Debussy", "Maurice Ravel", "Igor Stravinsky", "Sergueï Prokofiev"],
+              "correct": 2,
+              "theme": "culture",
+              "difficulte": "difficile",
+              "temps_de_reponse": 10
+            },
+            {
+              "question": "Quel est l'élément chimique dont le numéro atomique est 79 ?",
+              "options": ["Mercure", "Plomb", "Or", "Platine"],
+              "correct": 2,
+              "theme": "culture",
+              "difficulte": "difficile",
+              "temps_de_reponse": 10
+            },
+            {
+              "question": "Dans quelle ville italienne est né Antonio Vivaldi ?",
+              "options": ["Florence", "Rome", "Naples", "Venise"],
+              "correct": 3,
+              "theme": "culture",
+              "difficulte": "difficile",
+              "temps_de_reponse": 10
+            },
+            {
+              "question": "Qui a fondé l'école philosophique du cynisme ?",
+              "options": ["Diogène", "Antisthène", "Cratès de Thèbes", "Zénon de Citium"],
+              "correct": 1,
+              "theme": "culture",
+              "difficulte": "difficile",
+              "temps_de_reponse": 10
+            },
+            {
+              "question": "Quel architecte a conçu la Sagrada Familia à Barcelone ?",
+              "options": ["Frank Lloyd Wright", "Le Corbusier", "Antoni Gaudí", "Oscar Niemeyer"],
+              "correct": 2,
+              "theme": "culture",
+              "difficulte": "difficile",
+              "temps_de_reponse": 10
+            },
+            {
+              "question": "Quelle est la plus ancienne université d'Amérique ?",
+              "options": ["Harvard", "Université nationale autonome du Mexique", "Université de Saint-Domingue", "Yale"],
+              "correct": 2,
+              "theme": "culture",
+              "difficulte": "difficile",
+              "temps_de_reponse": 10
+            },
+            {
+              "question": "Qui a écrit 'Ulysse' ?",
+              "options": ["Virginia Woolf", "James Joyce", "Samuel Beckett", "D.H. Lawrence"],
+              "correct": 1,
+              "theme": "culture",
+              "difficulte": "difficile",
+              "temps_de_reponse": 10
+            },
+            {
+              "question": "Quel fleuve traverse Budapest ?",
+              "options": ["Le Rhin", "Le Danube", "La Vistule", "La Tamise"],
+              "correct": 1,
+              "theme": "culture",
+              "difficulte": "difficile",
+              "temps_de_reponse": 10
+            },
+            {
+              "question": "Qui a peint 'La Liberté guidant le peuple' ?",
+              "options": ["Jacques-Louis David", "Eugène Delacroix", "Théodore Géricault", "Jean-Auguste-Dominique Ingres"],
+              "correct": 1,
+              "theme": "culture",
+              "difficulte": "difficile",
+              "temps_de_reponse": 10
+            },
+            {
+              "question": "Quel est le premier élément du tableau périodique ?",
+              "options": ["Hélium", "Hydrogène", "Lithium", "Oxygène"],
+              "correct": 1,
+              "theme": "culture",
+              "difficulte": "difficile",
+              "temps_de_reponse": 10
+            },
+            {
+              "question": "Quelle est la capitale de la Lituanie ?",
+              "options": ["Riga", "Tallinn", "Kiev", "Vilnius"],
+              "correct": 3,
+              "theme": "culture",
+              "difficulte": "difficile",
+              "temps_de_reponse": 10
+            },
+            {
+              "question": "Qui a réalisé le film 'Le Septième Sceau' ?",
+              "options": ["Federico Fellini", "Ingmar Bergman", "Andrei Tarkovsky", "Akira Kurosawa"],
+              "correct": 1,
+              "theme": "culture",
+              "difficulte": "difficile",
+              "temps_de_reponse": 10
+            },
+            {
+              "question": "Dans quel musée se trouve 'Guernica' de Picasso ?",
+              "options": ["Musée Picasso de Barcelone", "Centre Pompidou", "Musée Reina Sofía", "MoMA"],
+              "correct": 2,
+              "theme": "culture",
+              "difficulte": "difficile",
+              "temps_de_reponse": 10
+            },
+            {
+              "question": "Quelle particule subatomique a été découverte au CERN en 2012 ?",
+              "options": ["Boson de Higgs", "Quark top", "Neutrino tau", "Graviton"],
+              "correct": 0,
+              "theme": "culture",
+              "difficulte": "difficile",
+              "temps_de_reponse": 10
+            },
+            {
+              "question": "Qui a écrit l'essai philosophique 'L'Être et le Néant' ?",
+              "options": ["Albert Camus", "Maurice Merleau-Ponty", "Jean-Paul Sartre", "Simone de Beauvoir"],
+              "correct": 2,
+              "theme": "culture",
+              "difficulte": "difficile",
+              "temps_de_reponse": 10
+            },
+            {
+              "question": "Quelle bataille navale a marqué la fin de la domination ottomane en Méditerranée ?",
+              "options": ["Bataille de Trafalgar", "Bataille de Lépante", "Bataille des Dardanelles", "Bataille de Salamine"],
+              "correct": 1,
+              "theme": "culture",
+              "difficulte": "difficile",
+              "temps_de_reponse": 10
+            },
+            {
+              "question": "Qui a composé l'opéra 'Wozzeck' ?",
+              "options": ["Arnold Schönberg", "Alban Berg", "Anton Webern", "Kurt Weill"],
+              "correct": 1,
+              "theme": "culture",
+              "difficulte": "difficile",
+              "temps_de_reponse": 10
+            },
+            {
+              "question": "Quel mathématicien a résolu le dernier théorème de Fermat en 1994 ?",
+              "options": ["Andrew Wiles", "Grigori Perelman", "Terence Tao", "Cédric Villani"],
+              "correct": 0,
+              "theme": "culture",
+              "difficulte": "difficile",
+              "temps_de_reponse": 10
+            },
+            {
+              "question": "Dans quelle ville se trouve la Bibliothèque Alexandrina, inspirée de l'ancienne bibliothèque d'Alexandrie ?",
+              "options": ["Le Caire", "Alexandrie", "Louxor", "Assouan"],
+              "correct": 1,
+              "theme": "culture",
+              "difficulte": "difficile",
+              "temps_de_reponse": 10
+            },
+            {
+              "question": "Qui est l'auteur de l'œuvre littéraire 'Les Frères Karamazov' ?",
+              "options": ["Léon Tolstoï", "Anton Tchekhov", "Fiodor Dostoïevski", "Nikolaï Gogol"],
+              "correct": 2,
+              "theme": "culture",
+              "difficulte": "difficile",
+              "temps_de_reponse": 10
+            },
+            {
+              "question": "Quel pays a le plus grand nombre d'îles au monde ?",
+              "options": ["Philippines", "Indonésie", "Suède", "Canada"],
+              "correct": 2,
+              "theme": "culture",
+              "difficulte": "difficile",
+              "temps_de_reponse": 10
+            },
+            {
+              "question": "Qui a peint le plafond de la chapelle Sixtine ?",
+              "options": ["Léonard de Vinci", "Michel-Ange", "Raphaël", "Botticelli"],
+              "correct": 1,
+              "theme": "culture",
+              "difficulte": "difficile",
+              "temps_de_reponse": 10
+            },
+            {
+              "question": "Quel prix Nobel a été décerné à Marie Curie en 1911 ?",
+              "options": ["Physique", "Chimie", "Médecine", "Paix"],
+              "correct": 1,
+              "theme": "culture",
+              "difficulte": "difficile",
+              "temps_de_reponse": 10
+            },
+            {
+              "question": "Quelle est la langue officielle du Brésil ?",
+              "options": ["Espagnol", "Portugais", "Français", "Anglais"],
+              "correct": 1,
+              "theme": "culture",
+              "difficulte": "difficile",
+              "temps_de_reponse": 10
+            },
+            {
+              "question": "Qui a composé 'La Mer' ?",
+              "options": ["Maurice Ravel", "Claude Debussy", "Erik Satie", "Gabriel Fauré"],
+              "correct": 1,
+              "theme": "culture",
+              "difficulte": "difficile",
+              "temps_de_reponse": 10
+            },
+            {
+              "question": "Quelle est la plus ancienne ville habitée continuellement dans le monde ?",
+              "options": ["Jéricho", "Damas", "Athènes", "Jérusalem"],
+              "correct": 0,
+              "theme": "culture",
+              "difficulte": "difficile",
+              "temps_de_reponse": 10
+            },
+            {
+              "question": "Qui a formulé le théorème d'incomplétude en mathématiques ?",
+              "options": ["Kurt Gödel", "Alan Turing", "Bertrand Russell", "David Hilbert"],
+              "correct": 0,
+              "theme": "culture",
+              "difficulte": "difficile",
+              "temps_de_reponse": 10
+            },
+            {
+              "question": "Quelle est la capitale du Paraguay ?",
+              "options": ["Montevideo", "La Paz", "Asunción", "Santiago"],
+              "correct": 2,
+              "theme": "culture",
+              "difficulte": "difficile",
+              "temps_de_reponse": 10
+            }
+          ]
